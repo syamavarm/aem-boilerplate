@@ -1,0 +1,365 @@
+@charset "UTF-8";
+
+.explore-securbank-account-options {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  color-scheme: light;
+  display: block;
+  margin: 0;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .explore-securbank-account-options:not([data-theme="light"]) {
+    --colors-surface: #212121;
+    --colors-surface-secondary: #181818;
+    --colors-text: #fff;
+    --colors-text-secondary: #afafaf;
+    --colors-text-tertiary: #8f8f8f;
+    --colors-border: rgb(255 255 255 / 12%);
+    --colors-focus-ring: #0285ff;
+    --colors-brand-accent: #3294a1;
+    --colors-on-brand-accent: #0d0d0d;
+
+    color-scheme: dark;
+  }
+}
+
+.explore-securbank-account-options[data-theme="dark"] {
+  --colors-surface: #212121;
+  --colors-surface-secondary: #181818;
+  --colors-text: #fff;
+  --colors-text-secondary: #afafaf;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(255 255 255 / 12%);
+  --colors-focus-ring: #0285ff;
+  --colors-brand-accent: #3294a1;
+  --colors-on-brand-accent: #0d0d0d;
+
+  color-scheme: dark;
+}
+
+.explore-securbank-account-options *,
+.explore-securbank-account-options *::before,
+.explore-securbank-account-options *::after {
+  box-sizing: border-box;
+}
+
+.explore-securbank-account-options ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+/* Neutralise boilerplate globals (h2/h3, p, ul, a, header, main img) inside the block. */
+.explore-securbank-account-options h2,
+.explore-securbank-account-options h3,
+.explore-securbank-account-options p,
+.explore-securbank-account-options ul {
+  margin: 0;
+  font-family: inherit;
+  scroll-margin: 0;
+}
+
+.explore-securbank-account-options header {
+  height: auto;
+}
+
+.explore-securbank-account-options .account-paths {
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.explore-securbank-account-options .paths-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.explore-securbank-account-options .paths-title {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+}
+
+.explore-securbank-account-options .paths-scope {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.explore-securbank-account-options .path-index {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.explore-securbank-account-options .path-index.path-index-scroll {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+}
+
+.explore-securbank-account-options .path-index-scroll > li {
+  flex: 0 0 min(260px, 75%);
+}
+
+.explore-securbank-account-options .path-link,
+.explore-securbank-account-options .path-link:any-link,
+.explore-securbank-account-options .path-link:hover {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.explore-securbank-account-options .path-link:hover {
+  border-color: var(--colors-text-secondary);
+}
+
+.explore-securbank-account-options .path-link[aria-current="true"] {
+  border-color: var(--colors-brand-accent);
+  box-shadow: inset 0 0 0 1px var(--colors-brand-accent);
+  background: var(--colors-surface);
+}
+
+.explore-securbank-account-options .path-name {
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+}
+
+.explore-securbank-account-options .path-count {
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.explore-securbank-account-options .path-link[aria-current="true"] .path-count {
+  color: var(--colors-brand-accent);
+}
+
+.explore-securbank-account-options .path-carousel {
+  list-style: none;
+  margin: 0 calc(-1 * var(--spacing-lg));
+  padding: 0 var(--spacing-lg) var(--spacing-xs);
+  display: flex;
+  gap: var(--spacing-md);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--spacing-lg);
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+}
+
+.explore-securbank-account-options .path-card {
+  flex: 0 0 min(300px, calc(100% - 40px));
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  min-width: 0;
+  padding: var(--spacing-md);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  background: var(--colors-surface);
+  scroll-margin-inline: var(--spacing-lg);
+  overflow-wrap: anywhere;
+}
+
+.explore-securbank-account-options .card-head {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: var(--spacing-md);
+  align-items: start;
+}
+
+.explore-securbank-account-options .card-head-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+  min-width: 0;
+}
+
+.explore-securbank-account-options .card-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  background: var(--colors-surface-secondary);
+}
+
+.explore-securbank-account-options .card-media img {
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.explore-securbank-account-options .card-position {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: var(--typography-title-font-weight);
+  font-variant-numeric: tabular-nums;
+}
+
+.explore-securbank-account-options .card-name {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+}
+
+.explore-securbank-account-options .card-description {
+  margin: 0;
+  min-height: calc(4 * var(--typography-body-small-line-height));
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.explore-securbank-account-options .feature-list {
+  list-style: none;
+  margin: 0;
+  padding: var(--spacing-md) 0 0;
+  border-top: 1px solid var(--colors-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  flex: 1 1 auto;
+}
+
+.explore-securbank-account-options .feature-item {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: var(--spacing-sm);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.explore-securbank-account-options .feature-check {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  color: var(--colors-brand-accent);
+}
+
+.explore-securbank-account-options .card-link,
+.explore-securbank-account-options .card-link:any-link,
+.explore-securbank-account-options .card-link:hover {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  min-height: 24px;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-brand-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.explore-securbank-account-options .card-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.explore-securbank-account-options .card-link svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.explore-securbank-account-options .card-link-slot {
+  display: block;
+  min-height: 24px;
+}
+
+.explore-securbank-account-options .path-link:focus-visible,
+.explore-securbank-account-options .card-link:focus-visible,
+.explore-securbank-account-options .path-carousel:focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.explore-securbank-account-options .empty-line {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+@media (width >= 640px) {
+  .explore-securbank-account-options .path-card {
+    flex-basis: calc((100% - var(--spacing-md)) / 2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .explore-securbank-account-options .path-carousel {
+    scroll-behavior: auto;
+  }
+
+  .explore-securbank-account-options .path-link {
+    transition: none;
+  }
+}
