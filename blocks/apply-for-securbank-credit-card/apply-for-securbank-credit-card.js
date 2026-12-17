@@ -1,4 +1,4 @@
-/* LLM Apps form preview, generated: sha256=0727ba11f3ad28893b1fcb66cee6affe67b25aebedc2bbdb02a70700231cfb05 */
+/* LLM Apps form preview, generated: sha256=9406ae65f63ef1ceb6f36aefb8dbee948de337bcfd7c059414bee6ec36d7d0a0 */
 // Loaded by the action-slug alias in the existing widget preview harness for native-embed forms.
 // The form runs live, exactly as in the runtime widget: its own document hosts the branch adapter,
 // and this harness answers the SDK handshake in place of the MCP host.
@@ -9,8 +9,15 @@ export function mountNativeFormPreview(block, bridge, url) {
   const attribute = String(url).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
   frame.srcdoc = '<!DOCTYPE html><html><head><meta charset="utf-8">'
     + '<meta name="viewport" content="width=device-width, initial-scale=1">'
-    + `<script type="module" nonce="aem" src="${new URL('/scripts/aem-form-embed.js', location.origin).href}"></script>`
     + `</head><body><aem-embed url="${attribute}"></aem-embed></body></html>`;
+  // The frame inherits the harness CSP (per-response nonce + 'strict-dynamic'), which blocks parser-inserted
+  // scripts. A script created by this trusted module is not parser-inserted, so the policy admits it.
+  frame.addEventListener('load', () => {
+    const adapter = frame.contentDocument.createElement('script');
+    adapter.type = 'module';
+    adapter.src = new URL('/scripts/aem-form-embed.js', location.origin).href;
+    frame.contentDocument.head.append(adapter);
+  }, { once: true });
 
   const reply = (id, result) => frame.contentWindow.postMessage({ jsonrpc: '2.0', id, result }, '*');
   const onMessage = (event) => {
