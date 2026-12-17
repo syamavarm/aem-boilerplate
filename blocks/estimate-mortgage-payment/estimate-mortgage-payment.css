@@ -1,0 +1,452 @@
+@charset "UTF-8";
+
+.estimate-mortgage-payment {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-surface-dark: #212121;
+  --colors-surface-secondary-dark: #181818;
+  --colors-text-dark: #fff;
+  --colors-text-secondary-dark: #afafaf;
+  --colors-text-tertiary-dark: #8f8f8f;
+  --colors-border-dark: rgb(255 255 255 / 12%);
+  --colors-focus-ring-dark: #0285ff;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --colors-brand-accent-dark: #3294a1;
+  --colors-on-brand-accent-dark: #0d0d0d;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-font-weight: 400;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --components-button-primary-height: 36px;
+  --components-badge-height: 22px;
+
+  color-scheme: light;
+  display: block;
+  margin: 0;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .estimate-mortgage-payment:not([data-theme="light"]) {
+    --colors-surface: var(--colors-surface-dark);
+    --colors-surface-secondary: var(--colors-surface-secondary-dark);
+    --colors-text: var(--colors-text-dark);
+    --colors-text-secondary: var(--colors-text-secondary-dark);
+    --colors-text-tertiary: var(--colors-text-tertiary-dark);
+    --colors-border: var(--colors-border-dark);
+    --colors-focus-ring: var(--colors-focus-ring-dark);
+    --colors-brand-accent: var(--colors-brand-accent-dark);
+    --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+
+    color-scheme: dark;
+  }
+}
+
+.estimate-mortgage-payment[data-theme="dark"] {
+  --colors-surface: var(--colors-surface-dark);
+  --colors-surface-secondary: var(--colors-surface-secondary-dark);
+  --colors-text: var(--colors-text-dark);
+  --colors-text-secondary: var(--colors-text-secondary-dark);
+  --colors-text-tertiary: var(--colors-text-tertiary-dark);
+  --colors-border: var(--colors-border-dark);
+  --colors-focus-ring: var(--colors-focus-ring-dark);
+  --colors-brand-accent: var(--colors-brand-accent-dark);
+  --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+
+  color-scheme: dark;
+}
+
+.estimate-mortgage-payment,
+.estimate-mortgage-payment *,
+.estimate-mortgage-payment *::before,
+.estimate-mortgage-payment *::after { box-sizing: border-box; }
+
+.estimate-mortgage-payment ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+/* Scoped overrides for boilerplate global selectors (h2, p, dl, ul, a, main img) */
+.estimate-mortgage-payment h2,
+.estimate-mortgage-payment p,
+.estimate-mortgage-payment dl,
+.estimate-mortgage-payment ul {
+  margin: 0;
+}
+
+.estimate-mortgage-payment h2 {
+  font-family: inherit;
+  scroll-margin: 0;
+}
+
+.estimate-mortgage-payment a.button-primary:any-link,
+.estimate-mortgage-payment a.button-primary:hover {
+  color: var(--colors-on-brand-accent);
+  text-decoration: none;
+}
+
+.estimate-mortgage-payment .state-line {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.estimate-mortgage-payment .mortgage-estimate {
+  display: grid;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  max-width: 768px;
+}
+
+/* Header: the offer the scenario leads into */
+.estimate-mortgage-payment .offer-head {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin: 0;
+}
+
+.estimate-mortgage-payment .offer-thumb {
+  flex: none;
+  width: 96px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  background: var(--colors-surface-secondary);
+}
+
+.estimate-mortgage-payment .offer-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.estimate-mortgage-payment .offer-title {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  text-wrap: balance;
+}
+
+.estimate-mortgage-payment .offer-sub {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+/* The worked scenario */
+.estimate-mortgage-payment .scenario {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.estimate-mortgage-payment .answer {
+  display: grid;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border-radius: var(--rounded-xl);
+  background: var(--colors-surface-secondary);
+  border: 1px solid var(--colors-border);
+}
+
+.estimate-mortgage-payment .answer-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.estimate-mortgage-payment .badge {
+  display: inline-flex;
+  align-items: center;
+  height: var(--components-badge-height);
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  border: 1px solid var(--colors-border);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: var(--typography-title-font-weight);
+  white-space: nowrap;
+}
+
+.estimate-mortgage-payment .answer-value {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-mortgage-payment .answer-value .per {
+  font-weight: var(--typography-body-font-weight);
+  color: var(--colors-text-secondary);
+}
+
+.estimate-mortgage-payment .answer-note {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+/* Split bar */
+.estimate-mortgage-payment .split {
+  display: grid;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid var(--colors-border);
+}
+
+.estimate-mortgage-payment .split-bar {
+  display: flex;
+  height: 8px;
+  border-radius: var(--rounded-full);
+  overflow: hidden;
+  background: var(--colors-border);
+  gap: 2px;
+}
+
+.estimate-mortgage-payment .split-principal {
+  background: var(--colors-brand-accent);
+  border-radius: var(--rounded-full);
+}
+
+.estimate-mortgage-payment .split-interest {
+  flex: 1;
+  background: var(--colors-text-tertiary);
+  border-radius: var(--rounded-full);
+}
+
+.estimate-mortgage-payment .split-legend {
+  display: grid;
+  gap: var(--spacing-xs);
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.estimate-mortgage-payment .split-legend div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+}
+
+.estimate-mortgage-payment .split-legend dt {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--colors-text-secondary);
+}
+
+.estimate-mortgage-payment .split-legend dd {
+  margin: 0 0 0 auto;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.estimate-mortgage-payment .swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--rounded-full);
+  flex: none;
+}
+
+.estimate-mortgage-payment .swatch-principal { background: var(--colors-brand-accent); }
+.estimate-mortgage-payment .swatch-interest { background: var(--colors-text-tertiary); }
+
+/* Ledger */
+.estimate-mortgage-payment .ledger {
+  margin: 0;
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  align-self: start;
+}
+
+.estimate-mortgage-payment .ledger-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.estimate-mortgage-payment .ledger-row + .ledger-row {
+  border-top: 1px solid var(--colors-border);
+}
+
+.estimate-mortgage-payment .ledger-row dt {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+  color: var(--colors-text-secondary);
+}
+
+.estimate-mortgage-payment .ledger-row dd {
+  margin: 0 0 0 auto;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.estimate-mortgage-payment .sign {
+  display: inline-block;
+  width: 1ch;
+  text-align: center;
+  color: var(--colors-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-mortgage-payment .ledger-row.is-result {
+  background: var(--colors-surface-secondary);
+}
+
+.estimate-mortgage-payment .ledger-row.is-result dt,
+.estimate-mortgage-payment .ledger-row.is-result dd {
+  color: var(--colors-text);
+  font-weight: var(--typography-title-font-weight);
+}
+
+.estimate-mortgage-payment .ledger-row .unit {
+  color: var(--colors-text-secondary);
+}
+
+.estimate-mortgage-payment .split-legend .split-total dt,
+.estimate-mortgage-payment .split-legend .split-total dd {
+  color: var(--colors-text);
+  font-weight: var(--typography-title-font-weight);
+}
+
+/* Offer copy */
+.estimate-mortgage-payment .offer-copy {
+  display: grid;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--colors-border);
+}
+
+.estimate-mortgage-payment .offer-description {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  max-width: 68ch;
+}
+
+.estimate-mortgage-payment .offer-features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--spacing-xs);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.estimate-mortgage-payment .offer-features li {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: flex-start;
+}
+
+.estimate-mortgage-payment .offer-features svg {
+  flex: none;
+  width: 16px;
+  height: 20px;
+  color: var(--colors-brand-accent);
+}
+
+.estimate-mortgage-payment .disclaimer {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+}
+
+.estimate-mortgage-payment .actions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.estimate-mortgage-payment .button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  height: var(--components-button-primary-height);
+  width: 100%;
+  padding: 0 var(--spacing-lg);
+  border-radius: var(--rounded-full);
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+  font-family: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+  text-decoration: none;
+  transition: filter 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.estimate-mortgage-payment .button-primary svg {
+  width: 14px;
+  height: 14px;
+}
+
+.estimate-mortgage-payment .button-primary:hover { filter: brightness(0.92); }
+
+.estimate-mortgage-payment .button-primary:focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+@media (width >= 600px) {
+  .estimate-mortgage-payment .scenario {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .estimate-mortgage-payment .button-primary { width: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .estimate-mortgage-payment .button-primary { transition: none; }
+}
