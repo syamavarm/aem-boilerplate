@@ -1,4 +1,4 @@
-/* LLM Apps form widget, generated: sha256=a88e246124766490528a85213afceac5d0747c72df0d2a670ce10ebec2066c76 */
+/* LLM Apps form widget, generated: sha256=239a7c9c57a39e31cd77767600bd11a403adcd3e636f10914c8bca4407a574d8 */
 /* Form block styles, loaded into the aem-embed shadow root next to this block. */
 @import url('../form/form.css');
 
@@ -31,7 +31,7 @@
   border-radius: var(--border-radius-md, 0.75rem);
 }
 
-.form-widget.form button[type='submit'] {
+.form-widget.form button {
   color: var(--form-button-color);
 }
 
