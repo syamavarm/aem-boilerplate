@@ -1,0 +1,498 @@
+@charset "UTF-8";
+
+.explore-securbank-products {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  color-scheme: light;
+  display: block;
+  margin: 0;
+  padding: 0;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .explore-securbank-products:not([data-theme="light"]) {
+    --colors-surface: #212121;
+    --colors-surface-secondary: #181818;
+    --colors-text: #fff;
+    --colors-text-secondary: #afafaf;
+    --colors-text-tertiary: #8f8f8f;
+    --colors-border: rgb(255 255 255 / 12%);
+    --colors-focus-ring: #0285ff;
+    --colors-brand-accent: #3294a1;
+    --colors-on-brand-accent: #0d0d0d;
+
+    color-scheme: dark;
+  }
+}
+
+.explore-securbank-products[data-theme="dark"] {
+  --colors-surface: #212121;
+  --colors-surface-secondary: #181818;
+  --colors-text: #fff;
+  --colors-text-secondary: #afafaf;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(255 255 255 / 12%);
+  --colors-focus-ring: #0285ff;
+  --colors-brand-accent: #3294a1;
+  --colors-on-brand-accent: #0d0d0d;
+
+  color-scheme: dark;
+}
+
+.explore-securbank-products *,
+.explore-securbank-products *::before,
+.explore-securbank-products *::after {
+  box-sizing: border-box;
+}
+
+.explore-securbank-products ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.explore-securbank-products :focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.explore-securbank-products .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.explore-securbank-products .products {
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* global boilerplate sets header height, heading/p/ul margins and sizes */
+.explore-securbank-products .products-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.explore-securbank-products .products-title {
+  margin: 0;
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  scroll-margin: 0;
+}
+
+.explore-securbank-products .products-summary {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.explore-securbank-products .carousel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin: 0;
+}
+
+.explore-securbank-products .carousel-track {
+  list-style: none;
+  margin: 0 calc(var(--spacing-lg) * -1);
+  padding: 0 var(--spacing-lg) var(--spacing-xs);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 280px;
+  gap: var(--spacing-md);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--spacing-lg);
+  scrollbar-width: none;
+  border-radius: var(--rounded-xl);
+}
+
+.explore-securbank-products .carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.explore-securbank-products .carousel-track:focus-visible {
+  outline-offset: -2px;
+}
+
+.explore-securbank-products .item {
+  position: relative;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin: 0;
+  padding: var(--spacing-md);
+  background: var(--colors-surface);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  min-width: 0;
+}
+
+.explore-securbank-products .item-head {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xs);
+}
+
+.explore-securbank-products .item-image {
+  flex: none;
+  width: 72px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--rounded-lg);
+  background: var(--colors-surface-secondary);
+  overflow: hidden;
+}
+
+.explore-securbank-products .item-image img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.explore-securbank-products .item-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+  min-width: 0;
+}
+
+.explore-securbank-products .badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-brand-accent);
+  box-shadow: inset 0 0 0 1px var(--colors-border);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.explore-securbank-products .family-position {
+  min-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-variant-numeric: tabular-nums;
+}
+
+.explore-securbank-products .badge.is-blank,
+.explore-securbank-products .family-position.is-blank {
+  visibility: hidden;
+}
+
+.explore-securbank-products .badge.is-blank {
+  width: 1px;
+}
+
+.explore-securbank-products .item-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  height: calc(var(--typography-title-line-height) * 2 + var(--typography-body-small-line-height) * 5 + var(--spacing-xs));
+}
+
+.explore-securbank-products .item-name {
+  margin: 0;
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  scroll-margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-wrap: balance;
+}
+
+.explore-securbank-products .item-description {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.explore-securbank-products .item-details {
+  height: 216px;
+  overflow-y: auto;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--rounded-md);
+  background: var(--colors-surface-secondary);
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-text-tertiary) transparent;
+}
+
+.explore-securbank-products .item-details.is-empty {
+  background: transparent;
+}
+
+.explore-securbank-products .details-label {
+  margin: 0 0 var(--spacing-xs);
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: 600;
+}
+
+.explore-securbank-products .details-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.explore-securbank-products .details-list li {
+  position: relative;
+  padding-left: var(--spacing-md);
+}
+
+.explore-securbank-products .details-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 4px;
+  height: 4px;
+  border-radius: var(--rounded-full);
+  background: var(--colors-text-secondary);
+}
+
+.explore-securbank-products .item-action {
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  margin-top: var(--spacing-xs);
+}
+
+/* global a:any-link / a:hover set color and remove underline */
+.explore-securbank-products .item-link,
+.explore-securbank-products .item-link:any-link,
+.explore-securbank-products .item-link:hover {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  min-height: 24px;
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  border-radius: var(--rounded-sm);
+  overflow-wrap: normal;
+}
+
+.explore-securbank-products .item-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.explore-securbank-products .link-icon {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.explore-securbank-products .carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+}
+
+.explore-securbank-products .carousel-status {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-variant-numeric: tabular-nums;
+}
+
+.explore-securbank-products .carousel-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.explore-securbank-products .carousel-buttons[hidden] {
+  display: none;
+}
+
+.explore-securbank-products .nav-button {
+  width: 36px;
+  height: 36px;
+  display: inline-grid;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.explore-securbank-products .nav-button:hover {
+  background: var(--colors-surface-secondary);
+}
+
+.explore-securbank-products .nav-button:disabled {
+  color: var(--colors-text-tertiary);
+  cursor: default;
+  background: var(--colors-surface);
+}
+
+.explore-securbank-products .nav-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.explore-securbank-products .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.explore-securbank-products .action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  margin: 0;
+  padding: 0 var(--spacing-lg);
+  border: 0;
+  border-radius: var(--rounded-full);
+  font-family: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.explore-securbank-products .action-primary {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.explore-securbank-products .action-primary:hover {
+  filter: brightness(0.92);
+}
+
+.explore-securbank-products .action-secondary {
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  box-shadow: inset 0 0 0 1px var(--colors-border);
+}
+
+.explore-securbank-products .action-secondary:hover {
+  filter: brightness(0.96);
+}
+
+.explore-securbank-products .send-notice {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.explore-securbank-products .send-notice:empty {
+  display: none;
+}
+
+.explore-securbank-products .empty-message {
+  margin: 0;
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+@media (width >= 600px) {
+  .explore-securbank-products .carousel-track {
+    grid-auto-columns: 296px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .explore-securbank-products .carousel-track {
+    scroll-behavior: smooth;
+  }
+
+  .explore-securbank-products .action-button,
+  .explore-securbank-products .nav-button {
+    transition: filter 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
