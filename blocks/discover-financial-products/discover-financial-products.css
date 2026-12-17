@@ -1,0 +1,461 @@
+@charset "UTF-8";
+
+.discover-financial-products {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-surface-dark: #212121;
+  --colors-surface-secondary-dark: #181818;
+  --colors-text-dark: #fff;
+  --colors-text-secondary-dark: #afafaf;
+  --colors-text-tertiary-dark: #8f8f8f;
+  --colors-border-dark: rgb(255 255 255 / 12%);
+  --colors-focus-ring-dark: #0285ff;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --colors-brand-accent-dark: #3294a1;
+  --colors-on-brand-accent-dark: #0d0d0d;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-font-weight: 400;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --components-button-primary-height: 36px;
+  --components-badge-height: 22px;
+
+  color-scheme: light;
+  display: block;
+  margin: 0;
+  background: var(--colors-surface);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  color: var(--colors-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .discover-financial-products:not([data-theme="light"]) {
+    --colors-surface: var(--colors-surface-dark);
+    --colors-surface-secondary: var(--colors-surface-secondary-dark);
+    --colors-text: var(--colors-text-dark);
+    --colors-text-secondary: var(--colors-text-secondary-dark);
+    --colors-text-tertiary: var(--colors-text-tertiary-dark);
+    --colors-border: var(--colors-border-dark);
+    --colors-focus-ring: var(--colors-focus-ring-dark);
+    --colors-brand-accent: var(--colors-brand-accent-dark);
+    --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+
+    color-scheme: dark;
+  }
+}
+
+.discover-financial-products[data-theme="dark"] {
+  --colors-surface: var(--colors-surface-dark);
+  --colors-surface-secondary: var(--colors-surface-secondary-dark);
+  --colors-text: var(--colors-text-dark);
+  --colors-text-secondary: var(--colors-text-secondary-dark);
+  --colors-text-tertiary: var(--colors-text-tertiary-dark);
+  --colors-border: var(--colors-border-dark);
+  --colors-focus-ring: var(--colors-focus-ring-dark);
+  --colors-brand-accent: var(--colors-brand-accent-dark);
+  --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+
+  color-scheme: dark;
+}
+
+.discover-financial-products,
+.discover-financial-products *,
+.discover-financial-products *::before,
+.discover-financial-products *::after {
+  box-sizing: border-box;
+}
+
+.discover-financial-products ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.discover-financial-products :focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.discover-financial-products .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* neutralise boilerplate globals (h2-h4, p, ul, header, footer, a, img) */
+.discover-financial-products h2,
+.discover-financial-products h3,
+.discover-financial-products h4,
+.discover-financial-products p,
+.discover-financial-products ul {
+  margin: 0;
+  font-family: inherit;
+}
+
+.discover-financial-products ul {
+  padding: 0;
+  list-style: none;
+}
+
+.discover-financial-products header,
+.discover-financial-products footer {
+  height: auto;
+  background: none;
+  font-size: inherit;
+}
+
+.discover-financial-products .offerings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg) 0;
+  max-width: 768px;
+}
+
+.discover-financial-products .offerings-head,
+.discover-financial-products .cat-rail,
+.discover-financial-products .offerings-actions,
+.discover-financial-products .empty-line,
+.discover-financial-products .action-status {
+  padding: 0 var(--spacing-lg);
+}
+
+.discover-financial-products .offerings-title {
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+}
+
+.discover-financial-products .offerings-meta,
+.discover-financial-products .empty-line,
+.discover-financial-products .action-status {
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.discover-financial-products .action-status[hidden] {
+  display: none;
+}
+
+.discover-financial-products .skeleton-line {
+  width: 180px;
+  max-width: 60%;
+  height: var(--typography-body-small-line-height);
+  margin-top: 2px;
+  border-radius: var(--rounded-sm);
+  background: var(--colors-surface-secondary);
+}
+
+/* category jump rail */
+.discover-financial-products .cat-rail {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.discover-financial-products .cat-rail ul {
+  display: flex;
+  gap: var(--spacing-sm);
+  width: max-content;
+}
+
+.discover-financial-products .cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 var(--spacing-md);
+  border-radius: var(--rounded-full);
+  border: 1px solid var(--colors-border);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.discover-financial-products .cat-chip:hover {
+  background: var(--colors-border);
+  color: var(--colors-text);
+  text-decoration: none;
+}
+
+.discover-financial-products .chip-count,
+.discover-financial-products .group-count {
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-brand-accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* grouped carousel */
+.discover-financial-products .track {
+  display: flex;
+  gap: var(--spacing-xl);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--spacing-lg);
+  padding: 0 var(--spacing-lg) var(--spacing-sm);
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+}
+
+.discover-financial-products .track:focus-visible {
+  outline-offset: -2px;
+  border-radius: var(--rounded-xl);
+}
+
+.discover-financial-products .cat-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  flex: none;
+  scroll-margin-inline: var(--spacing-lg);
+}
+
+.discover-financial-products .group-label {
+  position: sticky;
+  left: 0;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding-right: var(--spacing-sm);
+  background: var(--colors-surface);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  color: var(--colors-text);
+}
+
+.discover-financial-products .group-cards {
+  display: flex;
+  gap: var(--spacing-md);
+  border-top: 1px solid var(--colors-border);
+  padding-top: var(--spacing-sm);
+}
+
+.discover-financial-products .offer-card {
+  flex: none;
+  width: 272px;
+  position: relative;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  background: var(--colors-surface);
+}
+
+.discover-financial-products .image-frame {
+  aspect-ratio: 16 / 9;
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  background: var(--colors-surface-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.discover-financial-products .image-frame img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discover-financial-products .offer-name {
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  height: calc(var(--typography-title-line-height) * 2);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-wrap: balance;
+}
+
+.discover-financial-products .offer-desc {
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+  height: calc(var(--typography-body-small-line-height) * 4);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.discover-financial-products .includes {
+  height: calc(var(--typography-caption-line-height) + var(--spacing-xs) + var(--typography-body-small-line-height) * 5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  border-top: 1px solid var(--colors-border);
+  padding-top: var(--spacing-sm);
+  box-sizing: content-box;
+}
+
+.discover-financial-products .includes:empty {
+  border-top-color: transparent;
+}
+
+.discover-financial-products .includes-label {
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.discover-financial-products .includes-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+  border-radius: var(--rounded-sm);
+}
+
+.discover-financial-products .includes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.discover-financial-products .includes-list li {
+  position: relative;
+  padding-left: 14px;
+}
+
+.discover-financial-products .includes-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 8px;
+  width: 5px;
+  height: 5px;
+  border-radius: var(--rounded-full);
+  background: var(--colors-brand-accent);
+}
+
+.discover-financial-products .offer-link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  min-height: 24px;
+  margin-top: var(--spacing-xs);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.discover-financial-products .offer-link:hover {
+  color: var(--colors-brand-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.discover-financial-products .offer-link-empty {
+  visibility: hidden;
+}
+
+/* actions */
+.discover-financial-products .offerings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-xs);
+}
+
+.discover-financial-products .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--components-button-primary-height);
+  padding: 0 var(--spacing-lg);
+  border: 0;
+  border-radius: var(--rounded-full);
+  font: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.discover-financial-products .btn-primary {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.discover-financial-products .btn-primary:hover {
+  filter: brightness(0.92);
+}
+
+.discover-financial-products .btn-secondary {
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  border: 1px solid var(--colors-border);
+}
+
+.discover-financial-products .btn-secondary:hover {
+  background: var(--colors-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discover-financial-products * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .discover-financial-products .track {
+    scroll-behavior: smooth;
+  }
+}
