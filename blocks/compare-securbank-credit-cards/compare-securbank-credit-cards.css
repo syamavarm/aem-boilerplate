@@ -1,0 +1,563 @@
+@charset "UTF-8";
+
+.compare-securbank-credit-cards {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --colors-surface-dark: #212121;
+  --colors-surface-secondary-dark: #181818;
+  --colors-text-dark: #fff;
+  --colors-text-secondary-dark: #afafaf;
+  --colors-text-tertiary-dark: #8f8f8f;
+  --colors-border-dark: rgb(255 255 255 / 12%);
+  --colors-focus-ring-dark: #0285ff;
+  --colors-brand-accent-dark: #3294a1;
+  --colors-on-brand-accent-dark: #0d0d0d;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-font-weight: 400;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --components-button-primary-height: 36px;
+  --components-badge-height: 22px;
+
+  /* active theme */
+  --surface: var(--colors-surface);
+  --surface-secondary: var(--colors-surface-secondary);
+  --text: var(--colors-text);
+  --text-secondary: var(--colors-text-secondary);
+  --border: var(--colors-border);
+  --focus-ring: var(--colors-focus-ring);
+  --accent: var(--colors-brand-accent);
+  --on-accent: var(--colors-on-brand-accent);
+
+  color-scheme: light;
+  box-sizing: border-box;
+  margin: 0;
+  padding: var(--spacing-lg);
+  display: grid;
+  gap: var(--spacing-md);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .compare-securbank-credit-cards:not([data-theme="light"]) {
+    --surface: var(--colors-surface-dark);
+    --surface-secondary: var(--colors-surface-secondary-dark);
+    --text: var(--colors-text-dark);
+    --text-secondary: var(--colors-text-secondary-dark);
+    --border: var(--colors-border-dark);
+    --focus-ring: var(--colors-focus-ring-dark);
+    --accent: var(--colors-brand-accent-dark);
+    --on-accent: var(--colors-on-brand-accent-dark);
+
+    color-scheme: dark;
+  }
+}
+
+.compare-securbank-credit-cards[data-theme="dark"] {
+  --surface: var(--colors-surface-dark);
+  --surface-secondary: var(--colors-surface-secondary-dark);
+  --text: var(--colors-text-dark);
+  --text-secondary: var(--colors-text-secondary-dark);
+  --border: var(--colors-border-dark);
+  --focus-ring: var(--colors-focus-ring-dark);
+  --accent: var(--colors-brand-accent-dark);
+  --on-accent: var(--colors-on-brand-accent-dark);
+
+  color-scheme: dark;
+}
+
+.compare-securbank-credit-cards *,
+.compare-securbank-credit-cards *::before,
+.compare-securbank-credit-cards *::after {
+  box-sizing: border-box;
+}
+
+.compare-securbank-credit-cards ::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Keep the inline widget within 800px: the comparison group absorbs any overflow */
+.compare-securbank-credit-cards:has(> .compare-table) {
+  max-height: 800px;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+.compare-securbank-credit-cards > .compare-table {
+  min-height: 0;
+}
+
+/* Header (overrides boilerplate `header { height }`) */
+.compare-securbank-credit-cards .compare-head {
+  display: grid;
+  gap: var(--spacing-xs);
+  height: auto;
+}
+
+.compare-securbank-credit-cards .compare-title {
+  margin: 0;
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  text-wrap: balance;
+  scroll-margin: 0;
+}
+
+.compare-securbank-credit-cards .diff-summary {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .diff-list {
+  display: contents;
+}
+
+.compare-securbank-credit-cards .badge {
+  display: inline-flex;
+  align-items: center;
+  height: var(--components-badge-height);
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.compare-securbank-credit-cards .badge-highlight {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.compare-securbank-credit-cards .category {
+  text-transform: capitalize;
+}
+
+/* Comparison table */
+.compare-securbank-credit-cards .compare-table {
+  border: 1px solid var(--border);
+  border-radius: var(--rounded-xl);
+  max-height: var(--compare-table-max-height, 624px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.compare-securbank-credit-cards .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--spacing-md);
+  padding: var(--spacing-md);
+}
+
+.compare-securbank-credit-cards .row + .row {
+  border-top: 1px solid var(--border);
+}
+
+.compare-securbank-credit-cards .row-label {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-xs) var(--spacing-sm);
+  margin-bottom: var(--spacing-xs);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .corner {
+  display: none;
+}
+
+/* Card columns: subgrid keeps image, name, badge, description and link aligned */
+.compare-securbank-credit-cards .row-head {
+  grid-template-rows: auto auto auto 1fr auto;
+  row-gap: 6px;
+}
+
+.compare-securbank-credit-cards .card-col {
+  grid-row: span 5;
+  display: grid;
+  grid-template-rows: subgrid;
+  min-width: 0;
+}
+
+.compare-securbank-credit-cards .card-art {
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  max-width: 96px;
+  border-radius: var(--rounded-lg);
+  background: var(--surface-secondary);
+  overflow: hidden;
+}
+
+.compare-securbank-credit-cards .card-art img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+}
+
+.compare-securbank-credit-cards .card-name {
+  margin: 0;
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  overflow-wrap: anywhere;
+  scroll-margin: 0;
+}
+
+.compare-securbank-credit-cards .card-badges {
+  min-height: var(--components-badge-height);
+  display: flex;
+}
+
+.compare-securbank-credit-cards .card-desc {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .card-link,
+.compare-securbank-credit-cards .card-link:hover {
+  justify-self: start;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  border-radius: var(--rounded-sm);
+}
+
+.compare-securbank-credit-cards .card-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.compare-securbank-credit-cards .card-link-slot {
+  min-height: var(--typography-body-small-line-height);
+}
+
+/* Merged rows: one value for both cards */
+.compare-securbank-credit-cards .cell-merged {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.compare-securbank-credit-cards .cell {
+  min-width: 0;
+}
+
+.compare-securbank-credit-cards .figures {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-md);
+}
+
+.compare-securbank-credit-cards .figures-stack {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--spacing-sm);
+}
+
+.compare-securbank-credit-cards .figure {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+}
+
+.compare-securbank-credit-cards .figure dt {
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .figure dd {
+  margin: 0;
+  font-weight: var(--typography-title-font-weight);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.compare-securbank-credit-cards .figures-stack .figure dd {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.compare-securbank-credit-cards .value {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-securbank-credit-cards .value-empty {
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .same-tag {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .same-tag svg {
+  flex: none;
+  color: var(--accent);
+}
+
+/* Disclosures: an exclusive group, one open at a time */
+.compare-securbank-credit-cards .terms {
+  border-top: 1px solid var(--border);
+}
+
+.compare-securbank-credit-cards .terms summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  min-height: 44px;
+  padding: 0 var(--spacing-md);
+  cursor: pointer;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-securbank-credit-cards .terms summary::-webkit-details-marker {
+  display: none;
+}
+
+.compare-securbank-credit-cards .terms-name {
+  font-weight: var(--typography-title-font-weight);
+}
+
+.compare-securbank-credit-cards .terms-meta {
+  color: var(--text-secondary);
+  margin-right: auto;
+}
+
+.compare-securbank-credit-cards .chevron {
+  flex: none;
+  color: var(--text-secondary);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.compare-securbank-credit-cards .terms[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.compare-securbank-credit-cards .terms summary:hover {
+  background: var(--surface-secondary);
+}
+
+.compare-securbank-credit-cards .terms-body {
+  padding: 0 var(--spacing-md) var(--spacing-md);
+}
+
+.compare-securbank-credit-cards .terms-list {
+  margin: 0;
+  padding: 0 0 0 var(--spacing-lg);
+  display: grid;
+  gap: var(--spacing-sm);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-securbank-credit-cards .terms-list li::marker {
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .terms-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--spacing-md);
+}
+
+.compare-securbank-credit-cards .terms-col {
+  display: grid;
+  gap: var(--spacing-xs);
+  align-content: start;
+  min-width: 0;
+}
+
+.compare-securbank-credit-cards .terms-card {
+  margin: 0;
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-caption-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-caption-line-height);
+  color: var(--text-secondary);
+  scroll-margin: 0;
+}
+
+/* Action (overrides boilerplate footer and button rules) */
+.compare-securbank-credit-cards .compare-actions {
+  display: flex;
+  flex-wrap: wrap;
+  height: auto;
+}
+
+.compare-securbank-credit-cards .button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--components-button-primary-height);
+  margin: 0;
+  padding: 0 var(--spacing-lg);
+  border: 0;
+  border-radius: var(--rounded-full);
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.compare-securbank-credit-cards .button-primary:hover {
+  filter: brightness(0.92);
+}
+
+.compare-securbank-credit-cards .send-status {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--text-secondary);
+}
+
+.compare-securbank-credit-cards .send-status:empty {
+  display: none;
+}
+
+.compare-securbank-credit-cards a:focus-visible,
+.compare-securbank-credit-cards button:focus-visible,
+.compare-securbank-credit-cards .terms summary:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.compare-securbank-credit-cards .terms summary:focus-visible {
+  outline-offset: -2px;
+  border-radius: var(--rounded-md);
+}
+
+/* Chat column (768px) */
+@media (width >= 560px) {
+  .compare-securbank-credit-cards {
+    gap: var(--spacing-lg);
+  }
+
+  .compare-securbank-credit-cards .row {
+    grid-template-columns: 9.5rem minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--spacing-lg);
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+
+  .compare-securbank-credit-cards .row-label {
+    grid-column: 1;
+    margin: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .compare-securbank-credit-cards .corner {
+    display: block;
+  }
+
+  .compare-securbank-credit-cards .card-col {
+    grid-column: auto;
+  }
+
+  .compare-securbank-credit-cards .cell-merged {
+    grid-column: 2 / -1;
+  }
+
+  .compare-securbank-credit-cards .card-art {
+    max-width: 168px;
+  }
+
+  .compare-securbank-credit-cards .row-head {
+    row-gap: var(--spacing-sm);
+  }
+
+  .compare-securbank-credit-cards .terms summary {
+    padding: 0 var(--spacing-lg);
+  }
+
+  .compare-securbank-credit-cards .terms-body {
+    padding: 0 var(--spacing-lg) var(--spacing-md);
+  }
+
+  .compare-securbank-credit-cards .button-primary {
+    width: auto;
+  }
+
+  .compare-securbank-credit-cards .compare-actions {
+    justify-content: flex-end;
+  }
+
+  .compare-securbank-credit-cards .send-status {
+    text-align: right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .compare-securbank-credit-cards .chevron {
+    transition: none;
+  }
+}
