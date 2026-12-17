@@ -1,4 +1,4 @@
-/* LLM Apps form widget, generated: sha256=df6bd65268716888a7849b1e9809a51ecffe21e360e24b3c4b81ade4be73790a */
+/* LLM Apps form widget, generated: sha256=a9d8994f697bd3ce8192ec79386c1ec30b3ab2e30201376eb7fd16e5419160b4 */
 /*
  * LLM Apps form widget: one block on one shared page for every form action. Nothing in
  * here is specific to a form: the action's handler downloads the form's definition (an AEM
@@ -37,9 +37,17 @@ function loadFormVariables() {
 const SITE = new URL('../../', import.meta.url);
 const FORM_STYLES = new URL('blocks/form/', SITE).href;
 
-function useSiteCodeBase() {
+// aem-embed builds `${origin}${codeBasePath}` (fonts.css after this block returns), so an absolute value must not
+// outlive the form block's decorate, which reads it only within its own await chain (the Worker is off).
+async function withSiteCodeBase(run) {
   window.hlx = window.hlx || {};
-  if (!window.hlx.codeBasePath) window.hlx.codeBasePath = SITE.href.replace(/\/$/, '');
+  const original = window.hlx.codeBasePath;
+  if (!original) window.hlx.codeBasePath = SITE.href.replace(/\/$/, '');
+  try {
+    return await run();
+  } finally {
+    window.hlx.codeBasePath = original;
+  }
 }
 
 function mirrorFormStyles(root) {
@@ -224,7 +232,6 @@ export default async function decorate(block, bridge) {
       model.subscribe((e) => finish({ ok: false, status: e?.payload?.status }), 'submitError');
     },
   });
-  useSiteCodeBase();
   loadFormVariables();
   mirrorFormStyles(block.getRootNode());
   // form.css scopes every rule to `main .form`, the form block's own class.
@@ -242,7 +249,8 @@ export default async function decorate(block, bridge) {
   if (result._meta.formConverted === true) formConstants?.setSubmitBaseUrl?.('');
   if (sheet) submitHostname = sheet.hostname;
   // Rely only on the form block's markup, not on what its decorate returns: block versions differ there.
-  await decorateForm(block).catch((error) => console.warn('Form widget could not render the definition', error));
+  await withSiteCodeBase(() => decorateForm(block))
+    .catch((error) => console.warn('Form widget could not render the definition', error));
   const form = block.querySelector('form');
   if (!form) {
     message(block, 'The form is not available right now.');
