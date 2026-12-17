@@ -1,0 +1,41 @@
+/* LLM Apps form widget, generated: sha256=a88e246124766490528a85213afceac5d0747c72df0d2a670ce10ebec2066c76 */
+/* Form block styles, loaded into the aem-embed shadow root next to this block. */
+@import url('../form/form.css');
+
+.form-widget.form {
+  --form-background-color: var(--color-background-primary, Canvas);
+  --form-input-background-color: var(--color-background-secondary, Canvas);
+  --form-label-color: var(--color-text-primary, CanvasText);
+  --form-paragraph-color: var(--color-text-secondary, GrayText);
+  --form-input-border-color: var(--color-border-primary, GrayText);
+  --form-font-size-s: 0.875rem;
+  --form-label-font-weight: 500;
+  --form-input-padding: 0.625rem 0.75rem;
+  --form-field-horz-gap: 1rem;
+  --form-field-vert-gap: 1rem;
+  --form-button-background-color: var(--color-text-primary, CanvasText);
+  --form-button-background-hover-color: var(--color-text-secondary, GrayText);
+  --form-button-color: var(--color-background-primary, Canvas);
+  --form-button-padding: 0.625rem 1rem;
+
+  color: var(--form-label-color);
+  font: 0.875rem/1.5 var(--font-family-sans, system-ui, sans-serif);
+  max-inline-size: 42rem;
+  margin-inline: auto;
+  padding-block: 0.5rem;
+}
+
+.form-widget.form :is(input:not([type='checkbox'], [type='radio']), select, textarea, button) {
+  color: inherit;
+  font: inherit;
+  border-radius: var(--border-radius-md, 0.75rem);
+}
+
+.form-widget.form button[type='submit'] {
+  color: var(--form-button-color);
+}
+
+.form-widget.form :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
