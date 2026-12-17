@@ -1,0 +1,157 @@
+{
+  "arguments": {
+    "query": "chip design and implementation tools",
+    "portfolio_area": "Design"
+  },
+  "records": [
+    {
+      "id": "synopsys-products-1",
+      "name": "Fusion Compiler",
+      "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+      "features": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+      "product_id": "fusion-compiler",
+      "portfolio_area": "Design",
+      "category": "Physical Implementation",
+      "product_family": null,
+      "purpose": "Synthesis & Implementation"
+    },
+    {
+      "id": "synopsys-products-2",
+      "name": "Synopsys IC Compiler II",
+      "description": "Synopsys IC Compiler™ II is the industry leading place and route solution that delivers best-in-class quality-of-results (QoR) for next generation designs across all market verticals and process technologies, while enabling unprecedented productivity.",
+      "features": [
+        "Best-in-class QoR: Efficient engines, ML tech & parallel optimization tackle PPA & TTM pressures for top designs",
+        "Rapid Advanced Nodes: Top foundry certification & support for rapid adoption of new advanced nodes",
+        "Golden Signoff: Native signoff timing, extraction & power analysis accelerate design closure"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/ic-compiler-ii-hero-banner?qlt=82&ts=1762557960870&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/ic-compiler.html",
+      "product_id": "ic-compiler",
+      "portfolio_area": "Design",
+      "category": "Physical Implementation",
+      "product_family": null,
+      "purpose": "The Leader in Place and Route"
+    },
+    {
+      "id": "synopsys-products-3",
+      "name": "Synopsys Design Compiler NXT",
+      "description": "Synopsys Design Compiler® NXT is the latest innovation in the Synopsys Design Compiler family of RTL Synthesis products, extending the market-leading synthesis position of Synopsys Design Compiler Graphical.",
+      "features": [
+        "2X Faster Runtime: New optimization & intelligent multi-threading technologies for better scalability.",
+        "Improved QoR: 12% lower power & 10% smaller area with advanced optimizations & CCD technology.",
+        "Cloud-Ready: Synopsys Cloud Digital Instance provides pre-configured, simplified, automated synthesis flows."
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/design-compiler-nxt?qlt=82&ts=1762557538305&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/rtl-synthesis-test/design-compiler-nxt.html",
+      "product_id": "design-compiler-nxt",
+      "portfolio_area": "Design",
+      "category": "RTL Design and Synthesis",
+      "product_family": "Design Compiler",
+      "purpose": "Next-Gen RTL Synthesis"
+    },
+    {
+      "id": "synopsys-products-4",
+      "name": "PrimeTime Static Timing Analysis",
+      "description": "As the industry's trusted golden signoff solution, PrimeTime provides comprehensive timing, signal integrity, power, and variation-aware analysis while incorporating real-world physics effects directly into timing signoff.",
+      "features": [
+        "Fast & Memory-Efficient: Offers rapid, memory-efficient computing using scalar, distributed and multicore processing",
+        "Golden Signoff Solution: Provides a reliable signoff for timing, signal integrity, power, variations and multiphysics effects",
+        "Scalable & Distributed Analysis: Handles large chip designs with distributed, scalable analysis architecture"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/signoff-product-fig6?qlt=82&ts=1728943144859&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/signoff/primetime.html",
+      "product_id": "primetime",
+      "portfolio_area": "Design",
+      "category": "Signoff",
+      "product_family": "PrimeTime Suite",
+      "purpose": "Design Signoff"
+    },
+    {
+      "id": "synopsys-products-10",
+      "name": "Custom Compiler",
+      "description": "Synopsys Custom Compiler™, enabled with Synopsys Multiphysics Fusion™ capabilities, is a modern design environment for full-custom analog, custom digital, RF, and mixed-signal IC design.",
+      "features": [
+        "Mixed-signal design entry, design debug, simulation management, analysis, and reporting",
+        "Visually assisted layout automation that delivers 2-10X higher productivity, especially for advanced-node FinFET designs",
+        "Built-in verification capabilities, including design rule checking, electromigration analysis, and parasitic extraction",
+        "Integrated multiphysics HFSS-IC analysis"
+      ],
+      "price": null,
+      "image_url": null,
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/custom-design-platform/custom-compiler.html",
+      "product_id": "custom-compiler",
+      "portfolio_area": "Design",
+      "category": "Custom Design Family",
+      "product_family": "Synopsys Custom Design Family",
+      "purpose": "Analog & Custom IC Design"
+    },
+    {
+      "id": "synopsys-products-11",
+      "name": "PrimeSim HSPICE",
+      "description": "PrimeSim HSPICE is the industry’s ‘gold standard’ for accurate circuit simulation and offers foundry-certified MOS device models with state-of-the-art simulation and analysis algorithms.",
+      "features": [
+        "Foundry-certified MOS device models",
+        "State-of-the-art simulation and analysis algorithms",
+        "Seamlessly integrated with and empowered by other simulation engines in the PrimeSim continuum"
+      ],
+      "price": null,
+      "image_url": null,
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/ams-simulation/primesim-hspice.html",
+      "product_id": "primesim-hspice",
+      "portfolio_area": "Design",
+      "category": "AMS Simulation",
+      "product_family": "PrimeSim",
+      "purpose": "The Gold Standard for Accurate Circuit Simulation"
+    },
+    {
+      "id": "synopsys-products-12",
+      "name": "3DIC Compiler",
+      "description": "The Synopsys 3DIC Compiler platform enables efficient multi-die/advanced package co-design and optimization for 2.5D and 3D multi-die designs.",
+      "features": [
+        "Seamless, in-design, signoff-quality multiphysics solvers for thermal, power integrity, signal integrity, and stress analysis, enabled by Synopsys Multiphysics Fusion capabilities",
+        "Automated high-speed die-to-die routing for UCIe and HBM improves efficiency, signal integrity, and scalability.",
+        "Support for a wide range of advanced packaging technologies, including interposer-based designs, silicon interposer, organic interposer, LSI bridge, fanout, and system-on-wafer, provides flexibility.",
+        "Support for major foundries including TSMC, Samsung, Intel Foundry, GlobalFoundries, Rapidus, and UMC.",
+        "Integration with silicon-proven Synopsys IP streamlines implementation and IP integration.",
+        "Combination of 3DIC Compiler, Synopsys TestMAX and Silicon Lifecycle Management solutions enables test, repair, & analytics functions."
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/3dic-compiler-fig1-1?qlt=82&ts=1759774074176&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/3dic-design.html",
+      "product_id": "3dic-design",
+      "portfolio_area": "Design",
+      "category": null,
+      "product_family": null,
+      "purpose": "Multi-die Design"
+    },
+    {
+      "id": "synopsys-products-13",
+      "name": "TestMAX ATPG",
+      "description": "Synopsys TestMAX™ ATPG is Synopsys’ state-of-the-art pattern generation solution that enables design teams to meet their test quality and cost goals with unprecedented speed.",
+      "features": [
+        "Generates high-coverage test patterns in hours instead of days",
+        "Lowers test time and cost with fewer patterns than existing solutions",
+        "Enables highly efficient utilization of hardware resources for ATPG",
+        "Ensures easy, risk-free deployment into design and test flows"
+      ],
+      "price": null,
+      "image_url": null,
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/test-automation/testmax-atpg.html",
+      "product_id": "testmax-atpg",
+      "portfolio_area": "Design",
+      "category": "Test Automation",
+      "product_family": "TestMAX",
+      "purpose": "Advanced Pattern Generation"
+    }
+  ]
+}
