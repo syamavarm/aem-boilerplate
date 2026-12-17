@@ -1,4 +1,4 @@
-/* LLM Apps form widget, generated: sha256=01756b05a5736b2b428e9f1662a7cda9f3fffd2c1ae7ffe0521458fbc5bcad96 */
+/* LLM Apps form widget, generated: sha256=0a0bb152e5439fe9f07c5ae561ef713f3e4132fcd5f05fec21804fc28a8cf01c */
 /*
  * LLM Apps form widget: one block on one shared page for every form action. Nothing in
  * here is specific to a form: the action's handler downloads the form's definition (an AEM
@@ -14,7 +14,7 @@
  * - a form that posts to the AEM Forms Submission Service names this site, not the sandbox,
  *   as the host the service reads the form's definition from.
  */
-import decorateForm from '../form/form.js';
+import decorateForm, * as formBlock from '../form/form.js';
 
 // The block's CSS lives in the aem-embed shadow root, where `:root` matches nothing.
 // Loading form.css into the document as well makes its `:root` custom properties
@@ -195,12 +195,30 @@ function handBack(block, bridge, formTitle) {
 
 export default async function decorate(block, bridge) {
   block.textContent = '';
-  if (!bridge?.isConnected || bridge.hostContext?.preview === true) {
+  const preview = bridge?.hostContext?.preview === true;
+  if (!bridge?.isConnected && !preview) {
     message(block, 'This form opens when the assistant calls the tool.');
     return;
   }
 
   const result = await bridge.toolResult;
+  if (preview) {
+    const definition = result?._meta?.formDefinition;
+    if (!Array.isArray(definition?.items) || typeof formBlock.generateFormRendition !== 'function') {
+      message(block, 'This form opens when the assistant calls the tool.');
+      return;
+    }
+    useSiteCodeBase();
+    loadFormVariables();
+    block.classList.add('form-widget', 'form');
+    const layout = document.createElement('form');
+    // Render fields only: do not initialize rules, the submit client, or the host bridge.
+    layout.addEventListener('submit', (event) => event.preventDefault());
+    await formBlock.generateFormRendition(definition, layout, 'form-preview');
+    layout.querySelectorAll('button[type="submit"]').forEach((button) => { button.disabled = true; });
+    block.append(layout);
+    return;
+  }
   const markup = formMarkup(result?._meta || {});
   if (!markup) {
     message(block, 'The form is not available right now.');
