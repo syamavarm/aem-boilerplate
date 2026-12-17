@@ -1,0 +1,65 @@
+{
+  "arguments": {
+    "product_ids": "fusion-compiler,ic-compiler"
+  },
+  "records": [
+    {
+      "id": "synopsys-products-1",
+      "name": "Fusion Compiler",
+      "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+      "features": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+      "product_id": "fusion-compiler",
+      "portfolio_area": "Design",
+      "category": "Physical Implementation",
+      "product_family": null,
+      "ip_type": null,
+      "capabilities": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "use_cases": [],
+      "integrations": [
+        "Synopsys DSO.ai"
+      ],
+      "positioning": "Achieve Your Simply Better PPA™"
+    },
+    {
+      "id": "synopsys-products-2",
+      "name": "Synopsys IC Compiler II",
+      "description": "Synopsys IC Compiler™ II is the industry leading place and route solution that delivers best-in-class quality-of-results (QoR) for next generation designs across all market verticals and process technologies, while enabling unprecedented productivity.",
+      "features": [
+        "Best-in-class QoR: Efficient engines, ML tech & parallel optimization tackle PPA & TTM pressures for top designs",
+        "Rapid Advanced Nodes: Top foundry certification & support for rapid adoption of new advanced nodes",
+        "Golden Signoff: Native signoff timing, extraction & power analysis accelerate design closure"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/ic-compiler-ii-hero-banner?qlt=82&ts=1762557960870&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/ic-compiler.html",
+      "product_id": "ic-compiler",
+      "portfolio_area": "Design",
+      "category": "Physical Implementation",
+      "product_family": null,
+      "ip_type": null,
+      "capabilities": [
+        "Flat and hierarchical design planning",
+        "Early design exploration",
+        "Congestion aware placement and optimization",
+        "Clock tree synthesis",
+        "Advanced node routing convergence",
+        "Manufacturing compliance",
+        "Signoff closure"
+      ],
+      "use_cases": [],
+      "integrations": [],
+      "positioning": "The Leader in Place and Route"
+    }
+  ]
+}
