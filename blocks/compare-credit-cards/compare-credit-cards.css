@@ -1,0 +1,493 @@
+@charset "UTF-8";
+
+.compare-credit-cards {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --colors-surface-dark: #212121;
+  --colors-surface-secondary-dark: #181818;
+  --colors-text-dark: #fff;
+  --colors-text-secondary-dark: #afafaf;
+  --colors-text-tertiary-dark: #8f8f8f;
+  --colors-border-dark: rgb(255 255 255 / 12%);
+  --colors-focus-ring-dark: #0285ff;
+  --colors-brand-accent-dark: #3294a1;
+  --colors-on-brand-accent-dark: #0d0d0d;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  /* active theme */
+  --surface: var(--colors-surface);
+  --surface-secondary: var(--colors-surface-secondary);
+  --text: var(--colors-text);
+  --text-secondary: var(--colors-text-secondary);
+  --border: var(--colors-border);
+  --focus-ring: var(--colors-focus-ring);
+  --accent: var(--colors-brand-accent);
+  --on-accent: var(--colors-on-brand-accent);
+
+  color-scheme: light;
+
+  /* full-bleed inside the boilerplate wrapper; resolves to 0 in the host embed */
+  display: block;
+  margin: 0 calc(50% - 50vw);
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .compare-credit-cards:not([data-theme="light"]) {
+    --surface: var(--colors-surface-dark);
+    --surface-secondary: var(--colors-surface-secondary-dark);
+    --text: var(--colors-text-dark);
+    --text-secondary: var(--colors-text-secondary-dark);
+    --border: var(--colors-border-dark);
+    --focus-ring: var(--colors-focus-ring-dark);
+    --accent: var(--colors-brand-accent-dark);
+    --on-accent: var(--colors-on-brand-accent-dark);
+
+    color-scheme: dark;
+  }
+}
+
+.compare-credit-cards[data-theme="dark"] {
+  --surface: var(--colors-surface-dark);
+  --surface-secondary: var(--colors-surface-secondary-dark);
+  --text: var(--colors-text-dark);
+  --text-secondary: var(--colors-text-secondary-dark);
+  --border: var(--colors-border-dark);
+  --focus-ring: var(--colors-focus-ring-dark);
+  --accent: var(--colors-brand-accent-dark);
+  --on-accent: var(--colors-on-brand-accent-dark);
+
+  color-scheme: dark;
+}
+
+.compare-credit-cards,
+.compare-credit-cards *,
+.compare-credit-cards *::before,
+.compare-credit-cards *::after {
+  box-sizing: border-box;
+}
+
+.compare-credit-cards ::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* neutralise boilerplate globals (h2/h3, p/dl/ul margins, links, main img) */
+.compare-credit-cards h2,
+.compare-credit-cards h3,
+.compare-credit-cards p,
+.compare-credit-cards dl,
+.compare-credit-cards ul {
+  margin: 0;
+  font-family: inherit;
+  scroll-margin: 0;
+}
+
+.compare-credit-cards .card-compare {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Answer */
+.compare-credit-cards .answer-title {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  text-wrap: balance;
+}
+
+.compare-credit-cards .state-line {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+/* Mirrored card heads around a hairline spine; slots align as rows */
+.compare-credit-cards .compare-head {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows, 4), auto);
+}
+
+.compare-credit-cards .item-head {
+  min-width: 0;
+  grid-row: span var(--rows, 4);
+  display: grid;
+  grid-template-rows: subgrid;
+  row-gap: var(--spacing-sm);
+}
+
+.compare-credit-cards .item-head:not(:last-child) {
+  padding-right: var(--spacing-md);
+}
+
+.compare-credit-cards .item-head + .item-head {
+  padding-left: var(--spacing-md);
+  border-left: 1px solid var(--border);
+}
+
+.compare-credit-cards .item-image {
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  max-width: 96px;
+  border-radius: var(--rounded-lg);
+  background: var(--surface-secondary);
+  overflow: hidden;
+}
+
+.compare-credit-cards .item-image img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+}
+
+.compare-credit-cards .item-name {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+}
+
+.compare-credit-cards .item-name a,
+.compare-credit-cards .item-name a:any-link,
+.compare-credit-cards .item-name a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  border-radius: var(--rounded-sm);
+  overflow-wrap: normal;
+}
+
+.compare-credit-cards .item-name a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.compare-credit-cards .item-description,
+.compare-credit-cards .item-slot {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-credit-cards .item-slot {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs) var(--spacing-sm);
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid var(--border);
+}
+
+.compare-credit-cards .slot-value {
+  color: var(--text);
+}
+
+.compare-credit-cards .badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--surface-secondary);
+  color: var(--accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  white-space: nowrap;
+}
+
+.compare-credit-cards .badge-highlight {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+/* Shared facts: one value across both columns */
+.compare-credit-cards .shared {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+  padding-top: var(--spacing-md);
+}
+
+.compare-credit-cards .group-title {
+  margin: 0 0 var(--spacing-sm);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+}
+
+.compare-credit-cards .stats {
+  margin: 0;
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  gap: var(--spacing-md) var(--spacing-lg);
+}
+
+.compare-credit-cards .stat {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.compare-credit-cards .stat dt,
+.compare-credit-cards .offer-line dt {
+  color: var(--text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-credit-cards .stat dd {
+  margin: 0;
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  font-weight: var(--typography-title-font-weight);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.compare-credit-cards .offer-line {
+  margin: var(--spacing-sm) 0 0;
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 var(--spacing-md);
+}
+
+.compare-credit-cards .offer-line dd {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+/* Disclosures: one open at a time */
+.compare-credit-cards .lists {
+  margin-top: var(--spacing-sm);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.compare-credit-cards .list-panel + .list-panel {
+  border-top: 1px solid var(--border);
+}
+
+.compare-credit-cards .list-panel summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  border-radius: var(--rounded-sm);
+}
+
+.compare-credit-cards .list-panel summary::-webkit-details-marker {
+  display: none;
+}
+
+.compare-credit-cards .summary-text {
+  font-weight: var(--typography-title-font-weight);
+}
+
+.compare-credit-cards .list-panel summary:hover .summary-text {
+  color: var(--accent);
+}
+
+.compare-credit-cards .summary-count {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.compare-credit-cards .chevron {
+  margin-left: auto;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--text-secondary);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.compare-credit-cards .list-panel[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.compare-credit-cards .list-body {
+  max-height: var(--list-body-max, 128px);
+  overflow-y: auto;
+  padding: 0 0 var(--spacing-md);
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.compare-credit-cards .list-columns {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+  gap: var(--spacing-md);
+}
+
+.compare-credit-cards .many-items .compare-head,
+.compare-credit-cards .many-items .list-columns {
+  grid-template-columns: repeat(var(--cols, 2), minmax(220px, 1fr));
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+
+.compare-credit-cards .list-column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.compare-credit-cards .list-column-title {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: var(--typography-title-font-weight);
+}
+
+.compare-credit-cards .list-text,
+.compare-credit-cards .fact-list {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-credit-cards .fact-list {
+  padding-left: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.compare-credit-cards .fact-list li::marker {
+  color: var(--text-secondary);
+}
+
+/* Actions */
+.compare-credit-cards .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm) var(--spacing-md);
+}
+
+.compare-credit-cards .button-primary {
+  appearance: none;
+  border: 0;
+  margin: 0;
+  height: 36px;
+  padding: 0 var(--spacing-lg);
+  border-radius: var(--rounded-full);
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+  cursor: pointer;
+}
+
+.compare-credit-cards .button-primary:hover {
+  filter: brightness(0.92);
+}
+
+.compare-credit-cards .action-status {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.compare-credit-cards .action-status:empty {
+  display: none;
+}
+
+.compare-credit-cards .item-name a:focus-visible,
+.compare-credit-cards .list-panel summary:focus-visible,
+.compare-credit-cards .button-primary:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (width >= 600px) {
+  .compare-credit-cards .item-head:not(:last-child) {
+    padding-right: var(--spacing-lg);
+  }
+
+  .compare-credit-cards .item-head + .item-head {
+    padding-left: var(--spacing-lg);
+  }
+
+  .compare-credit-cards .item-image {
+    max-width: 176px;
+  }
+
+  .compare-credit-cards .list-body {
+    --list-body-max: 140px;
+  }
+
+  .compare-credit-cards .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .compare-credit-cards .card-compare {
+    padding: var(--spacing-lg);
+    gap: var(--spacing-lg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .compare-credit-cards .chevron {
+    transition: none;
+  }
+}
