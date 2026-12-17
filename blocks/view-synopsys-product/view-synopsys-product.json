@@ -1,0 +1,170 @@
+{
+  "arguments": {
+    "product_id": "fusion-compiler"
+  },
+  "records": [
+    {
+      "id": "synopsys-products-1",
+      "name": "Fusion Compiler",
+      "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+      "features": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+      "product_id": "fusion-compiler",
+      "portfolio_area": "Design",
+      "category": "Physical Implementation",
+      "product_family": null,
+      "ip_type": null,
+      "interface_standards": [],
+      "capabilities": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "use_cases": [],
+      "target_applications": [],
+      "foundry_or_process": null,
+      "related_products": [
+        "DSO.ai"
+      ],
+      "resources": [
+        {
+          "title": "PPA(V): Performance-Per-Watt Optimization with Variable Operating Voltage",
+          "type": "White Paper",
+          "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/white-papers/voltage-optimization-wp.pdf"
+        },
+        {
+          "title": "Getting Better Results Faster with the Singular RTL-to-GDSII Product",
+          "type": "Blog",
+          "url": "https://www.synopsys.com/blogs/chip-design/improving-results-quickly-with-singular-rtl-to-gdsii-product.html"
+        },
+        {
+          "title": "An Automated Method for Adding Resiliency to Mission-Critical SoC Designs",
+          "type": "White Paper",
+          "url": "https://www.synopsys.com/resources/automated-method-soc-designs.html"
+        },
+        {
+          "title": "Fusion Compiler Parametric Scenario Extension: Scaling Design Scenarios Without Scaling Risk",
+          "type": "Blog",
+          "url": "https://www.synopsys.com/blogs/chip-design/fusion-compiler-scaling-design.html"
+        }
+      ],
+      "next_steps": [
+        {
+          "label": "Datasheet",
+          "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/fusion-compiler-ds.pdf"
+        },
+        {
+          "label": "Explore Videos",
+          "url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler/videos.html"
+        },
+        {
+          "label": "Get Started",
+          "url": "https://www.synopsys.com/contact-sales.html"
+        }
+      ]
+    }
+  ],
+  "compare_options": [
+    {
+      "id": "synopsys-products-2",
+      "name": "Synopsys IC Compiler II",
+      "product_id": "ic-compiler"
+    },
+    {
+      "id": "synopsys-products-3",
+      "name": "Synopsys Design Compiler NXT",
+      "product_id": "design-compiler-nxt"
+    },
+    {
+      "id": "synopsys-products-4",
+      "name": "PrimeTime Static Timing Analysis",
+      "product_id": "primetime"
+    },
+    {
+      "id": "synopsys-products-5",
+      "name": "VCS: Functional Verification Solution",
+      "product_id": "vcs"
+    },
+    {
+      "id": "synopsys-products-6",
+      "name": "Verdi",
+      "product_id": "verdi"
+    },
+    {
+      "id": "synopsys-products-7",
+      "name": "VC Formal",
+      "product_id": "vc-formal"
+    },
+    {
+      "id": "synopsys-products-8",
+      "name": "ZeBu Emulation",
+      "product_id": "emulation"
+    },
+    {
+      "id": "synopsys-products-9",
+      "name": "HAPS Pre-Silicon Prototyping",
+      "product_id": "prototyping"
+    },
+    {
+      "id": "synopsys-products-10",
+      "name": "Custom Compiler",
+      "product_id": "custom-compiler"
+    },
+    {
+      "id": "synopsys-products-11",
+      "name": "PrimeSim HSPICE",
+      "product_id": "primesim-hspice"
+    },
+    {
+      "id": "synopsys-products-12",
+      "name": "3DIC Compiler",
+      "product_id": "3dic-design"
+    },
+    {
+      "id": "synopsys-products-13",
+      "name": "TestMAX ATPG",
+      "product_id": "testmax-atpg"
+    },
+    {
+      "id": "synopsys-products-14",
+      "name": "Synopsys PCIe IP Solutions",
+      "product_id": "pci-express"
+    },
+    {
+      "id": "synopsys-products-15",
+      "name": "Synopsys CXL IP Solutions",
+      "product_id": "cxl"
+    },
+    {
+      "id": "synopsys-products-16",
+      "name": "Synopsys DDR IP Solutions",
+      "product_id": "ddr"
+    },
+    {
+      "id": "synopsys-products-17",
+      "name": "Synopsys Die-to-Die IP Solutions",
+      "product_id": "die-to-die"
+    },
+    {
+      "id": "synopsys-products-18",
+      "name": "Synopsys Ethernet IP Solutions",
+      "product_id": "ethernet"
+    },
+    {
+      "id": "synopsys-products-19",
+      "name": "Synopsys USB IP Solutions",
+      "product_id": "usb"
+    },
+    {
+      "id": "synopsys-products-20",
+      "name": "Synopsys tRoot Hardware Security Modules",
+      "product_id": "root-of-trust"
+    }
+  ]
+}
