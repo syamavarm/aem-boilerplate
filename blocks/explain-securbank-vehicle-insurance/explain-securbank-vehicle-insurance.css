@@ -1,0 +1,351 @@
+@charset "UTF-8";
+
+/* Block root: carries the html/body rules and the DESIGN.md tokens of index.html. */
+.explain-securbank-vehicle-insurance {
+  color-scheme: light dark;
+
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-font-weight: 400;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  display: block;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .explain-securbank-vehicle-insurance:not([data-theme="light"]) {
+    --colors-surface: #212121;
+    --colors-surface-secondary: #181818;
+    --colors-text: #fff;
+    --colors-text-secondary: #afafaf;
+    --colors-text-tertiary: #8f8f8f;
+    --colors-border: rgb(255 255 255 / 12%);
+    --colors-focus-ring: #0285ff;
+    --colors-brand-accent: #3294a1;
+    --colors-on-brand-accent: #0d0d0d;
+  }
+}
+
+.explain-securbank-vehicle-insurance[data-theme="dark"] {
+  --colors-surface: #212121;
+  --colors-surface-secondary: #181818;
+  --colors-text: #fff;
+  --colors-text-secondary: #afafaf;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(255 255 255 / 12%);
+  --colors-focus-ring: #0285ff;
+  --colors-brand-accent: #3294a1;
+  --colors-on-brand-accent: #0d0d0d;
+}
+
+.explain-securbank-vehicle-insurance *,
+.explain-securbank-vehicle-insurance *::before,
+.explain-securbank-vehicle-insurance *::after {
+  box-sizing: border-box;
+}
+
+/* Neutralise boilerplate globals (h2, p, ul margins) inside the block. */
+.explain-securbank-vehicle-insurance h2,
+.explain-securbank-vehicle-insurance p,
+.explain-securbank-vehicle-insurance ul {
+  margin: 0;
+}
+
+.explain-securbank-vehicle-insurance ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.explain-securbank-vehicle-insurance .insurance-explainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+/* The user's own words */
+.explain-securbank-vehicle-insurance .situation {
+  margin: 0;
+  padding: var(--spacing-md);
+  background: var(--colors-surface-secondary);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.explain-securbank-vehicle-insurance .situation-label {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+  color: var(--colors-text-secondary);
+}
+
+.explain-securbank-vehicle-insurance .situation-text {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text);
+}
+
+.explain-securbank-vehicle-insurance .priority {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: 0;
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.explain-securbank-vehicle-insurance .badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  border: 1px solid var(--colors-border);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: var(--typography-title-font-weight);
+  white-space: nowrap;
+}
+
+/* The published product */
+.explain-securbank-vehicle-insurance .product {
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.explain-securbank-vehicle-insurance .product-head {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.explain-securbank-vehicle-insurance .product-image {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: var(--rounded-lg);
+  background: var(--colors-surface-secondary);
+  overflow: hidden;
+}
+
+.explain-securbank-vehicle-insurance .product-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.explain-securbank-vehicle-insurance .product-name {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--typography-title-font-size);
+  line-height: var(--typography-title-line-height);
+  font-weight: var(--typography-title-font-weight);
+  scroll-margin: 0;
+}
+
+.explain-securbank-vehicle-insurance .product-description {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.explain-securbank-vehicle-insurance .feature-count {
+  margin: 0;
+  padding-top: var(--spacing-xs);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.explain-securbank-vehicle-insurance .feature-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--colors-border);
+}
+
+.explain-securbank-vehicle-insurance .feature {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: var(--spacing-sm);
+  align-items: start;
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid var(--colors-border);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+}
+
+.explain-securbank-vehicle-insurance .feature:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.explain-securbank-vehicle-insurance .feature-mark {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  color: var(--colors-brand-accent);
+}
+
+.explain-securbank-vehicle-insurance .boundary {
+  margin: 0;
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+}
+
+/* Actions (a and button share one look; overrides boilerplate a/button globals) */
+.explain-securbank-vehicle-insurance .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.explain-securbank-vehicle-insurance .action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  height: 36px;
+  margin: 0;
+  padding: 0 var(--spacing-lg);
+  border: 0;
+  border-radius: var(--rounded-full);
+  font-family: var(--font-family);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+  flex: 1 1 auto;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: normal;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: filter 150ms ease-out, background-color 150ms ease-out;
+}
+
+.explain-securbank-vehicle-insurance .action-primary,
+.explain-securbank-vehicle-insurance .action-primary:any-link {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.explain-securbank-vehicle-insurance .action-secondary {
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  border: 1px solid var(--colors-border);
+}
+
+.explain-securbank-vehicle-insurance .action:hover {
+  filter: brightness(0.92);
+  text-decoration: none;
+}
+
+.explain-securbank-vehicle-insurance .action-primary:hover {
+  color: var(--colors-on-brand-accent);
+}
+
+.explain-securbank-vehicle-insurance .action-secondary:hover {
+  color: var(--colors-text);
+}
+
+.explain-securbank-vehicle-insurance .action:focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.explain-securbank-vehicle-insurance .action-icon {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.explain-securbank-vehicle-insurance .empty-line {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+@media (width >= 600px) {
+  .explain-securbank-vehicle-insurance .action {
+    flex: 0 0 auto;
+  }
+
+  .explain-securbank-vehicle-insurance .product-head {
+    grid-template-columns: 208px minmax(0, 1fr);
+    gap: var(--spacing-lg);
+  }
+
+  .explain-securbank-vehicle-insurance .feature-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--spacing-lg);
+  }
+
+  .explain-securbank-vehicle-insurance .feature:nth-last-child(2):nth-child(odd) {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .explain-securbank-vehicle-insurance .action {
+    transition: none;
+  }
+}
