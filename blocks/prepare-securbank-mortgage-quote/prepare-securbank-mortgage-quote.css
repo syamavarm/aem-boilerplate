@@ -1,0 +1,374 @@
+@charset "UTF-8";
+
+.prepare-securbank-mortgage-quote {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #087c89;
+  --colors-on-brand-accent: #fff;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-font-weight: 400;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --components-button-primary-height: 36px;
+  --components-badge-height: 22px;
+
+  color-scheme: light;
+  display: block;
+  margin: 0;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .prepare-securbank-mortgage-quote:not([data-theme="light"]) {
+    --colors-surface: #212121;
+    --colors-surface-secondary: #181818;
+    --colors-text: #fff;
+    --colors-text-secondary: #afafaf;
+    --colors-text-tertiary: #8f8f8f;
+    --colors-border: rgb(255 255 255 / 12%);
+    --colors-focus-ring: #0285ff;
+    --colors-brand-accent: #3294a1;
+    --colors-on-brand-accent: #0d0d0d;
+
+    color-scheme: dark;
+  }
+}
+
+.prepare-securbank-mortgage-quote[data-theme="dark"] {
+  --colors-surface: #212121;
+  --colors-surface-secondary: #181818;
+  --colors-text: #fff;
+  --colors-text-secondary: #afafaf;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(255 255 255 / 12%);
+  --colors-focus-ring: #0285ff;
+  --colors-brand-accent: #3294a1;
+  --colors-on-brand-accent: #0d0d0d;
+
+  color-scheme: dark;
+}
+
+.prepare-securbank-mortgage-quote *,
+.prepare-securbank-mortgage-quote *::before,
+.prepare-securbank-mortgage-quote *::after {
+  box-sizing: border-box;
+}
+
+.prepare-securbank-mortgage-quote ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+/* Neutralise boilerplate globals (header height, heading/paragraph margins, link colors). */
+.prepare-securbank-mortgage-quote header {
+  height: auto;
+}
+
+.prepare-securbank-mortgage-quote h1,
+.prepare-securbank-mortgage-quote h2,
+.prepare-securbank-mortgage-quote p,
+.prepare-securbank-mortgage-quote dl,
+.prepare-securbank-mortgage-quote ul,
+.prepare-securbank-mortgage-quote figure {
+  margin: 0;
+  font-family: inherit;
+}
+
+.prepare-securbank-mortgage-quote .scenario {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.prepare-securbank-mortgage-quote .scenario-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.prepare-securbank-mortgage-quote .scenario-title {
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  text-wrap: balance;
+}
+
+.prepare-securbank-mortgage-quote .scenario-context {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.prepare-securbank-mortgage-quote .scenario-answer,
+.prepare-securbank-mortgage-quote .scenario-message {
+  margin: 0;
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  text-wrap: pretty;
+}
+
+.prepare-securbank-mortgage-quote .scenario-answer strong,
+.prepare-securbank-mortgage-quote .ledger-value.is-worked {
+  font-weight: var(--typography-title-font-weight);
+}
+
+.prepare-securbank-mortgage-quote .figure {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.prepare-securbank-mortgage-quote .ledger {
+  margin: 0;
+  padding: 0 var(--spacing-md);
+  background: var(--colors-surface-secondary);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+}
+
+.prepare-securbank-mortgage-quote .ledger-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: var(--spacing-sm);
+  min-height: 40px;
+  padding: var(--spacing-sm) 0;
+  border-top: 1px solid var(--colors-border);
+}
+
+.prepare-securbank-mortgage-quote .ledger-row:first-child {
+  border-top: 0;
+}
+
+.prepare-securbank-mortgage-quote .ledger dd {
+  margin: 0;
+}
+
+.prepare-securbank-mortgage-quote .ledger-label {
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.prepare-securbank-mortgage-quote .ledger-value {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.prepare-securbank-mortgage-quote .badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: var(--components-badge-height);
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  border: 1px solid var(--colors-border);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  white-space: nowrap;
+}
+
+.prepare-securbank-mortgage-quote .offerings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  max-height: 224px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: var(--rounded-lg);
+}
+
+.prepare-securbank-mortgage-quote .offerings:focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.prepare-securbank-mortgage-quote .offering {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  grid-template-areas: "media name" "body body";
+  gap: var(--spacing-sm) var(--spacing-md);
+  align-items: center;
+}
+
+.prepare-securbank-mortgage-quote .offering.no-media {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "name" "body";
+}
+
+.prepare-securbank-mortgage-quote .offering-media {
+  grid-area: media;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  background: var(--colors-surface-secondary);
+}
+
+.prepare-securbank-mortgage-quote .offering-name {
+  grid-area: name;
+  margin: 0;
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+}
+
+.prepare-securbank-mortgage-quote .offering-body {
+  grid-area: body;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  min-width: 0;
+}
+
+.prepare-securbank-mortgage-quote .offering-media img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prepare-securbank-mortgage-quote .offering-description,
+.prepare-securbank-mortgage-quote .offering-features {
+  margin: 0;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.prepare-securbank-mortgage-quote .offering-features {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.prepare-securbank-mortgage-quote .offering-features li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  gap: var(--spacing-xs);
+  color: var(--colors-text);
+}
+
+.prepare-securbank-mortgage-quote .feature-mark {
+  width: 16px;
+  height: 20px;
+  color: var(--colors-brand-accent);
+}
+
+.prepare-securbank-mortgage-quote .fine-print {
+  margin: 0;
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  color: var(--colors-text-secondary);
+}
+
+.prepare-securbank-mortgage-quote .actions {
+  display: flex;
+}
+
+.prepare-securbank-mortgage-quote .button-primary,
+.prepare-securbank-mortgage-quote .button-primary:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  height: var(--components-button-primary-height);
+  padding: 0 var(--spacing-lg);
+  border-radius: var(--rounded-full);
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: var(--typography-title-font-weight);
+  text-decoration: none;
+  overflow-wrap: normal;
+  transition: background-color 150ms ease-out;
+}
+
+.prepare-securbank-mortgage-quote .button-primary:hover {
+  background: color-mix(in srgb, var(--colors-brand-accent) 88%, var(--colors-text));
+  color: var(--colors-on-brand-accent);
+  text-decoration: none;
+}
+
+.prepare-securbank-mortgage-quote .button-primary:focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.prepare-securbank-mortgage-quote .button-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.prepare-securbank-mortgage-quote .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.prepare-securbank-mortgage-quote .actions .button-primary {
+  flex: 1;
+}
+
+@media (width >= 481px) {
+  .prepare-securbank-mortgage-quote .actions .button-primary {
+    flex: none;
+  }
+}
+
+@media (width >= 600px) {
+  .prepare-securbank-mortgage-quote .offering:not(.no-media) {
+    grid-template: "media name" auto "media body" 1fr / 160px minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prepare-securbank-mortgage-quote .button-primary {
+    transition: none;
+  }
+}
