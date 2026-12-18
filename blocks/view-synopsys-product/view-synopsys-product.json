@@ -1,0 +1,175 @@
+{
+  "arguments": {
+    "product_id": "fusion-compiler"
+  },
+  "records": [
+    {
+      "id": "synopsys-products-1",
+      "name": "Fusion Compiler",
+      "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+      "features": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+      "product_id": "fusion-compiler",
+      "portfolio": "Design (EDA)",
+      "category": "Physical Implementation",
+      "product_family": "Synopsys Digital Design Family",
+      "summary": "Achieve Your Simply Better PPA™",
+      "capabilities": [
+        "Maximize PPA: Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single Shell: Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Golden Signoff: Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "related_workflows": [
+        {
+          "name": "Synopsys DSO.ai",
+          "url": "https://www.synopsys.com/ai/ai-powered-eda/dso-ai.html"
+        }
+      ],
+      "resources": [
+        {
+          "type": "Datasheet",
+          "title": "Fusion Compiler Datasheet",
+          "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/fusion-compiler-ds.pdf"
+        },
+        {
+          "type": "Blog",
+          "title": "Using AI to Accelerate Chip Design: Dynamic, Adaptive Flows",
+          "url": "https://www.synopsys.com/blogs/chip-design/ai-chip-design-adaptive-flows.html"
+        },
+        {
+          "type": "Blog",
+          "title": "Beyond Human Reach: Meeting Design Targets Faster With AI-Driven Optimization",
+          "url": "https://semiengineering.com/beyond-human-reach-meeting-design-targets-faster-with-ai-driven-optimization/"
+        },
+        {
+          "type": "News Release",
+          "title": "AI-designed Chips Reach Scale with First 100 Commercial Tape-outs Using Synopsys Technology",
+          "url": "https://news.synopsys.com/2023-02-07-AI-designed-Chips-Reach-Scale-with-First-100-Commercial-Tape-outs-Using-Synopsys-Technology"
+        },
+        {
+          "type": "News",
+          "title": "SiFive and Synopsys Collaborate to Accelerate SoC Design",
+          "url": "https://www.businesswire.com/news/home/20221025005151/en/SiFive-and-Synopsys-Collaborate-to-Accelerate-SoC-Design"
+        }
+      ]
+    }
+  ],
+  "compare_options": [
+    {
+      "id": "synopsys-products-2",
+      "name": "Synopsys IC Compiler II",
+      "product_id": "ic-compiler"
+    },
+    {
+      "id": "synopsys-products-3",
+      "name": "PrimeTime Static Timing Analysis",
+      "product_id": "primetime"
+    },
+    {
+      "id": "synopsys-products-4",
+      "name": "PrimePower: RTL to Signoff Power Analysis",
+      "product_id": "primepower"
+    },
+    {
+      "id": "synopsys-products-5",
+      "name": "Synopsys RedHawk-SC",
+      "product_id": "redhawk-sc"
+    },
+    {
+      "id": "synopsys-products-6",
+      "name": "Synopsys StarRC",
+      "product_id": "starrc"
+    },
+    {
+      "id": "synopsys-products-7",
+      "name": "VCS: Functional Verification Solution",
+      "product_id": "vcs"
+    },
+    {
+      "id": "synopsys-products-8",
+      "name": "Verdi",
+      "product_id": "verdi"
+    },
+    {
+      "id": "synopsys-products-9",
+      "name": "VC Formal",
+      "product_id": "vc-formal"
+    },
+    {
+      "id": "synopsys-products-10",
+      "name": "ZeBu Server 5",
+      "product_id": "zebu-server"
+    },
+    {
+      "id": "synopsys-products-11",
+      "name": "ZeBu-200",
+      "product_id": "zebu-200"
+    },
+    {
+      "id": "synopsys-products-12",
+      "name": "HAPS-200",
+      "product_id": "haps-200"
+    },
+    {
+      "id": "synopsys-products-13",
+      "name": "HAPS-100",
+      "product_id": "haps-100"
+    },
+    {
+      "id": "synopsys-products-14",
+      "name": "Platform Architect",
+      "product_id": "platform-architect"
+    },
+    {
+      "id": "synopsys-products-15",
+      "name": "Virtualizer",
+      "product_id": "virtualizer"
+    },
+    {
+      "id": "synopsys-products-16",
+      "name": "PrimeSim HSPICE",
+      "product_id": "primesim-hspice"
+    },
+    {
+      "id": "synopsys-products-17",
+      "name": "PrimeSim XA",
+      "product_id": "primesim-xa"
+    },
+    {
+      "id": "synopsys-products-18",
+      "name": "Custom Compiler",
+      "product_id": "custom-compiler"
+    },
+    {
+      "id": "synopsys-products-19",
+      "name": "3DIC Compiler",
+      "product_id": "3dic-design"
+    },
+    {
+      "id": "synopsys-products-20",
+      "name": "Synopsys Complete IP Solution for PCI Express 7.0",
+      "product_id": "pci-express-7"
+    },
+    {
+      "id": "synopsys-products-21",
+      "name": "Synopsys IP for PCI Express (PCIe) 6.x",
+      "product_id": "pci-express-6"
+    },
+    {
+      "id": "synopsys-products-22",
+      "name": "Ansys HFSS",
+      "product_id": "ansys-hfss"
+    },
+    {
+      "id": "synopsys-products-23",
+      "name": "Ansys Icepak",
+      "product_id": "ansys-icepak"
+    }
+  ]
+}
