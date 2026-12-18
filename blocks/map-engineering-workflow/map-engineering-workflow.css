@@ -1,0 +1,528 @@
+@charset "UTF-8";
+
+.map-engineering-workflow {
+  --colors-surface: #fff;
+  --colors-surface-secondary: #f9f9f9;
+  --colors-text: #0d0d0d;
+  --colors-text-secondary: #5d5d5d;
+  --colors-text-tertiary: #8f8f8f;
+  --colors-border: rgb(13 13 13 / 10%);
+  --colors-focus-ring: #0169cc;
+  --colors-brand-accent: #7b4dbf;
+  --colors-on-brand-accent: #fff;
+  --colors-brand-secondary: #27215a;
+  --colors-on-brand-secondary: #fff;
+  --colors-hover-overlay: rgb(13 13 13 / 5%);
+  --colors-accent-hover: #6a3fae;
+  --colors-surface-dark: #212121;
+  --colors-surface-secondary-dark: #181818;
+  --colors-text-dark: #fff;
+  --colors-text-secondary-dark: #afafaf;
+  --colors-text-tertiary-dark: #8f8f8f;
+  --colors-border-dark: rgb(255 255 255 / 12%);
+  --colors-focus-ring-dark: #0285ff;
+  --colors-brand-accent-dark: #9f72e7;
+  --colors-on-brand-accent-dark: #0d0d0d;
+  --typography-font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", "Noto Sans", helvetica, arial, sans-serif;
+  --typography-title-font-size: 1rem;
+  --typography-title-font-weight: 600;
+  --typography-title-line-height: 1.5rem;
+  --typography-body-font-size: 1rem;
+  --typography-body-line-height: 1.5rem;
+  --typography-body-small-font-size: 0.875rem;
+  --typography-body-small-line-height: 1.25rem;
+  --typography-caption-font-size: 0.75rem;
+  --typography-caption-line-height: 1.125rem;
+  --rounded-sm: 6px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-xl: 12px;
+  --rounded-2xl: 16px;
+  --rounded-full: 9999px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --card-width: min(280px, 78vw);
+  --body-height: 168px;
+
+  color-scheme: light;
+  display: block;
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-family: var(--typography-font-family);
+  font-size: var(--typography-body-font-size);
+  line-height: var(--typography-body-line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  .map-engineering-workflow:not([data-theme="light"]) {
+    --colors-surface: var(--colors-surface-dark);
+    --colors-surface-secondary: var(--colors-surface-secondary-dark);
+    --colors-text: var(--colors-text-dark);
+    --colors-text-secondary: var(--colors-text-secondary-dark);
+    --colors-text-tertiary: var(--colors-text-tertiary-dark);
+    --colors-border: var(--colors-border-dark);
+    --colors-focus-ring: var(--colors-focus-ring-dark);
+    --colors-brand-accent: var(--colors-brand-accent-dark);
+    --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+    --colors-hover-overlay: rgb(255 255 255 / 6%);
+    --colors-accent-hover: #b08af0;
+
+    color-scheme: dark;
+  }
+
+}
+
+.map-engineering-workflow[data-theme="dark"] {
+  --colors-surface: var(--colors-surface-dark);
+  --colors-surface-secondary: var(--colors-surface-secondary-dark);
+  --colors-text: var(--colors-text-dark);
+  --colors-text-secondary: var(--colors-text-secondary-dark);
+  --colors-text-tertiary: var(--colors-text-tertiary-dark);
+  --colors-border: var(--colors-border-dark);
+  --colors-focus-ring: var(--colors-focus-ring-dark);
+  --colors-brand-accent: var(--colors-brand-accent-dark);
+  --colors-on-brand-accent: var(--colors-on-brand-accent-dark);
+  --colors-hover-overlay: rgb(255 255 255 / 6%);
+  --colors-accent-hover: #b08af0;
+
+  color-scheme: dark;
+}
+
+.map-engineering-workflow *,
+.map-engineering-workflow *::before,
+.map-engineering-workflow *::after {
+  box-sizing: border-box;
+}
+
+.map-engineering-workflow ::selection {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.map-engineering-workflow h1,
+.map-engineering-workflow h2,
+.map-engineering-workflow h3,
+.map-engineering-workflow h4,
+.map-engineering-workflow p,
+.map-engineering-workflow ul {
+  margin: 0;
+}
+
+.map-engineering-workflow :focus-visible {
+  outline: 2px solid var(--colors-focus-ring);
+  outline-offset: 2px;
+}
+
+.map-engineering-workflow .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.map-engineering-workflow .icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  display: inline;
+}
+
+.map-engineering-workflow .portfolio-map {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg) 0;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.map-engineering-workflow .map-header,
+.map-engineering-workflow .map-toolbar,
+.map-engineering-workflow .map-actions {
+  padding: 0 var(--spacing-lg);
+}
+
+.map-engineering-workflow .map-title {
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  text-wrap: balance;
+}
+
+.map-engineering-workflow .map-summary {
+  margin-top: var(--spacing-xs);
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  text-wrap: pretty;
+}
+
+.map-engineering-workflow .map-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.map-engineering-workflow .area-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  padding: 0;
+  list-style: none;
+}
+
+.map-engineering-workflow .area-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  min-height: 32px;
+  padding: 0 var(--spacing-md);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.map-engineering-workflow .area-pill:hover {
+  background: var(--colors-surface-secondary);
+}
+
+.map-engineering-workflow .area-count {
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.map-engineering-workflow .area-pill[aria-current="true"] {
+  border-color: var(--colors-brand-accent);
+  color: var(--colors-brand-accent);
+  font-weight: 600;
+}
+
+.map-engineering-workflow .area-pill[aria-current="true"] .area-count {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.map-engineering-workflow .carousel-nav {
+  display: flex;
+  gap: var(--spacing-xs);
+  flex: none;
+}
+
+.map-engineering-workflow .nav-button {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface);
+  color: var(--colors-text);
+  cursor: pointer;
+}
+
+.map-engineering-workflow .nav-button:hover {
+  background: var(--colors-surface-secondary);
+}
+
+.map-engineering-workflow .nav-button:disabled {
+  color: var(--colors-text-tertiary);
+  cursor: default;
+  background: var(--colors-surface);
+}
+
+.map-engineering-workflow .carousel {
+  position: relative;
+}
+
+.map-engineering-workflow .track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--card-width);
+  gap: var(--spacing-md);
+  margin: 0;
+  padding: 0 var(--spacing-lg) var(--spacing-sm);
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--spacing-lg);
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+}
+
+.map-engineering-workflow .track:focus-visible {
+  outline-offset: -2px;
+  border-radius: var(--rounded-xl);
+}
+
+.map-engineering-workflow .card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  border: 1px solid var(--colors-border);
+  border-radius: var(--rounded-xl);
+  background: var(--colors-surface);
+  scroll-snap-align: start;
+  scroll-margin-top: var(--spacing-lg);
+}
+
+.map-engineering-workflow .media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--rounded-lg);
+  background: var(--colors-surface-secondary);
+  display: grid;
+  place-items: center;
+}
+
+.map-engineering-workflow .media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  max-width: none;
+}
+
+.map-engineering-workflow .media-empty {
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+}
+
+.map-engineering-workflow .badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 var(--spacing-sm);
+  border-radius: var(--rounded-full);
+  background: var(--colors-surface-secondary);
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-caption-font-size);
+  line-height: var(--typography-caption-line-height);
+  font-weight: 600;
+}
+
+.map-engineering-workflow .area-badge {
+  position: absolute;
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+  border: 1px solid var(--colors-border);
+  background: var(--colors-surface);
+}
+
+.map-engineering-workflow .card-heading {
+  display: flex;
+  flex-direction: column;
+  min-height: 44px;
+}
+
+.map-engineering-workflow .item-name {
+  font-size: var(--typography-title-font-size);
+  font-weight: var(--typography-title-font-weight);
+  line-height: var(--typography-title-line-height);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.map-engineering-workflow .item-capability {
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.map-engineering-workflow .item-body {
+  height: var(--body-height);
+  overflow-y: auto;
+  padding: var(--spacing-sm) var(--spacing-md) var(--spacing-sm) 0;
+  border-top: 1px solid var(--colors-border);
+  border-bottom: 1px solid var(--colors-border);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  scrollbar-width: thin;
+  scrollbar-color: var(--colors-border) transparent;
+}
+
+.map-engineering-workflow .item-body:focus-visible {
+  outline-offset: 0;
+}
+
+.map-engineering-workflow .item-description {
+  color: var(--colors-text);
+}
+
+.map-engineering-workflow .feature-head {
+  margin-top: var(--spacing-md);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 600;
+}
+
+.map-engineering-workflow .feature-list {
+  margin-top: var(--spacing-xs);
+  padding-left: var(--spacing-lg);
+  color: var(--colors-text-secondary);
+}
+
+.map-engineering-workflow .feature-list li + li {
+  margin-top: 2px;
+}
+
+.map-engineering-workflow .feature-list li::marker {
+  color: var(--colors-brand-accent);
+}
+
+.map-engineering-workflow .item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  align-self: flex-start;
+  min-height: 24px;
+  color: var(--colors-brand-accent);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.map-engineering-workflow .item-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.map-engineering-workflow .map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.map-engineering-workflow .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 var(--spacing-lg);
+  border: 0;
+  border-radius: var(--rounded-full);
+  font: inherit;
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.map-engineering-workflow .button-primary {
+  background: var(--colors-brand-accent);
+  color: var(--colors-on-brand-accent);
+}
+
+.map-engineering-workflow .button-primary:hover {
+  background: var(--colors-accent-hover);
+}
+
+.map-engineering-workflow .button-secondary {
+  background: var(--colors-surface-secondary);
+  color: var(--colors-text);
+  box-shadow: inset 0 0 0 1px var(--colors-border);
+}
+
+.map-engineering-workflow .button-secondary:hover {
+  background: var(--colors-hover-overlay);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-engineering-workflow .track {
+    scroll-behavior: auto;
+  }
+
+  .map-engineering-workflow .area-pill,
+  .map-engineering-workflow .button {
+    transition: none;
+  }
+
+}
+
+.map-engineering-workflow .map-header {
+  height: auto;
+}
+
+.map-engineering-workflow h2,
+.map-engineering-workflow h3,
+.map-engineering-workflow h4 {
+  font-family: inherit;
+  scroll-margin: 0;
+}
+
+.map-engineering-workflow .area-pill:any-link,
+.map-engineering-workflow .area-pill:hover {
+  color: var(--colors-text);
+  text-decoration-line: none;
+}
+
+.map-engineering-workflow .area-pill[aria-current="true"]:any-link {
+  color: var(--colors-brand-accent);
+}
+
+.map-engineering-workflow .item-link:any-link,
+.map-engineering-workflow .item-link:hover {
+  color: var(--colors-brand-accent);
+  text-decoration-line: underline;
+}
+
+.map-engineering-workflow button.button {
+  max-width: none;
+  margin: 0;
+  border: 0;
+  padding: 0 var(--spacing-lg);
+  line-height: var(--typography-body-small-line-height);
+  overflow: visible;
+}
+
+.map-engineering-workflow .map-empty,
+.map-engineering-workflow .map-status {
+  padding: 0 var(--spacing-lg);
+  color: var(--colors-text-secondary);
+  font-size: var(--typography-body-small-font-size);
+  line-height: var(--typography-body-small-line-height);
+}
+
+.map-engineering-workflow [hidden] {
+  display: none;
+}
