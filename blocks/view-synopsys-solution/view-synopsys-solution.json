@@ -1,0 +1,76 @@
+{
+  "arguments": {
+    "solution_id": "ai-chip-development"
+  },
+  "records": [
+    {
+      "id": "synopsys-solutions-1",
+      "name": "AI Infrastructure",
+      "description": "Achieve first-pass silicon success wherever you are in your AI chip development journey.",
+      "features": [],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/ai-chips-thumbnail?qlt=82&ts=1784305437162&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/ai/ai-chip-development.html",
+      "solution_id": "ai-chip-development",
+      "industry": "AI Infrastructure",
+      "technology": null,
+      "summary": "Wherever you are in your AI chip development journey, trust Synopsys to help you achieve first-pass silicon success.",
+      "engineering_scope": [
+        "Architecture Exploration",
+        "Early Software Development",
+        "Silicon Front and Back-End",
+        "Advanced Packaging and Multi-Die Design",
+        "Security IP Solutions",
+        "Silicon Lifecycle Management"
+      ],
+      "benefits": [],
+      "workflow_elements": [
+        "Architecture Exploration",
+        "Early Software Development",
+        "Silicon Front-End",
+        "Silicon Back-End",
+        "Advanced Packaging and Multi-Die Design",
+        "Security IP",
+        "Silicon Lifecycle Management"
+      ],
+      "related_products": [
+        "Platform Architect",
+        "Data Center IP Solutions",
+        "Virtualizer",
+        "ZeBu Cloud",
+        "ZeBu",
+        "HAPS",
+        "Synopsys.ai",
+        "VCS",
+        "Verdi",
+        "VC Spyglass",
+        "VC Formal",
+        "HBM IP",
+        "DDR/LPDDR",
+        "PCIe",
+        "Ultra Ethernet IP",
+        "Synopsys Cloud",
+        "RTL Architect",
+        "Design Compiler",
+        "Fusion Compiler",
+        "IC Compiler II",
+        "DSO.ai",
+        "PrimeTime",
+        "PrimeShield",
+        "PrimeClosure",
+        "StarRC",
+        "IC Validator",
+        "NanoTime",
+        "ESP",
+        "Multi-Die",
+        "3DIC Compiler",
+        "Security IP",
+        "Silicon Lifecycle Management"
+      ],
+      "services": [],
+      "applicable_industries": [
+        "AI Infrastructure"
+      ]
+    }
+  ]
+}
