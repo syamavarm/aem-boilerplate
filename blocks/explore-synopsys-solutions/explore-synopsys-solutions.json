@@ -1,0 +1,52 @@
+{
+  "arguments": {
+    "question": "Which Synopsys solutions cover AI chips, aerospace and automotive programs?",
+    "industry": "AI Infrastructure, Aerospace & Government, Automotive"
+  },
+  "records": [
+    {
+      "id": "synopsys-solutions-1",
+      "name": "AI Infrastructure",
+      "description": "Achieve first-pass silicon success wherever you are in your AI chip development journey.",
+      "features": [],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/ai-chips-thumbnail?qlt=82&ts=1784305437162&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/ai/ai-chip-development.html",
+      "solution_id": "ai-chip-development",
+      "industry": "AI Infrastructure",
+      "technology": null,
+      "summary": "Wherever you are in your AI chip development journey, trust Synopsys to help you achieve first-pass silicon success."
+    },
+    {
+      "id": "synopsys-solutions-2",
+      "name": "Aerospace & Government",
+      "description": "Automate mission-critical silicon, software & optics development.",
+      "features": [
+        "Better QoR & Faster Development",
+        "DMEA Accredited Services",
+        "Rad-tolerant, Safe & Secure Designs",
+        "Solutions for Longevity & Reliability"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/aerospace-defense?qlt=82&ts=1786086400566&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/solutions/aerospace-government.html",
+      "solution_id": "aerospace-government",
+      "industry": "Aerospace & Government",
+      "technology": null,
+      "summary": "Synopsys enables Aerospace and Defense companies to build and deploy advanced systems that exceed mission requirements and address challenging application demands, including security, safety, longevity and reliability in harsh environments with low size, weight and power (SWaP) from sea to space. Synopsys is a US DoD trusted design service supplier through our subsidiary FirstPass Engineering."
+    },
+    {
+      "id": "synopsys-solutions-3",
+      "name": "Automotive",
+      "description": "Create & own your automotive innovation, from software to silicon.",
+      "features": [],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/automotive?qlt=82&ts=1786086418016&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/solutions/automotive.html",
+      "solution_id": "automotive",
+      "industry": "Automotive",
+      "technology": null,
+      "summary": "Synopsys accelerates innovation at automotive OEMs and Tier 1s with silicon to systems design solutions. Synopsys’ automotive solution enables hardware/software co-design to meet E/E, ECU, and SoC architecture requirements and expedites software development to reduce time to market while improving software quality with test automation. In addition, the solution ensures reliability by monitoring and analyzing critical silicon failures in-field throughout silicon lifecycle. Our comprehensive automotive-grade IP, virtual prototyping, design and verification, and silicon lifecycle management technologies help you create safe, secure, reliable, and high-quality software-defined vehicles."
+    }
+  ]
+}
