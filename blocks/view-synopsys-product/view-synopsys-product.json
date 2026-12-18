@@ -1,0 +1,79 @@
+{
+  "arguments": {
+    "product_id": "fusion-compiler"
+  },
+  "records": [
+    {
+      "id": "synopsys-products-1",
+      "name": "Fusion Compiler",
+      "description": "Fusion Compiler features a unique RTL-to-GDSII architecture that enables customers to reimagine what is possible from their designs and take the fast path to achieving maximum differentiation. It delivers superior levels of power, performance and area out-of-the-box, along with industry-best turnaround time.",
+      "features": [
+        "Maximize PPA",
+        "Single Shell",
+        "Golden Signoff"
+      ],
+      "price": null,
+      "image_url": "https://images.synopsys.com/is/image/synopsys/fusion-compiler-hero?qlt=82&ts=1762538930389&$responsive$&fit=constrain&dpr=off&wid=400",
+      "source_url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler.html",
+      "product_id": "fusion-compiler",
+      "portfolio_area": "EDA",
+      "product_category": "Synthesis & Implementation",
+      "ip_category": null,
+      "interface_or_standard": null,
+      "target_markets": [],
+      "process_nodes": [],
+      "capabilities": [
+        "Unified RTL-to-GDSII engines unlock top performance, power & area results",
+        "Single, integrated data model architecture for unmatched capacity, scalability, & productivity",
+        "Built-in signoff timing, parasitic extraction, & power analysis eliminate design iterations"
+      ],
+      "applications": [],
+      "related_resources": [
+        {
+          "title": "Using AI to Accelerate Chip Design: Dynamic, Adaptive Flows",
+          "type": "Blog",
+          "url": "https://www.synopsys.com/blogs/chip-design/ai-chip-design-adaptive-flows.html"
+        },
+        {
+          "title": "Beyond Human Reach: Meeting Design Targets Faster With AI-Driven Optimization",
+          "type": "Blog",
+          "url": "https://semiengineering.com/beyond-human-reach-meeting-design-targets-faster-with-ai-driven-optimization/"
+        },
+        {
+          "title": "AI-designed Chips Reach Scale with First 100 Commercial Tape-outs Using Synopsys Technology",
+          "type": "News Release",
+          "url": "https://news.synopsys.com/2023-02-07-AI-designed-Chips-Reach-Scale-with-First-100-Commercial-Tape-outs-Using-Synopsys-Technology"
+        },
+        {
+          "title": "SiFive and Synopsys Collaborate to Accelerate SoC Design",
+          "type": "News",
+          "url": "https://www.businesswire.com/news/home/20221025005151/en/SiFive-and-Synopsys-Collaborate-to-Accelerate-SoC-Design"
+        },
+        {
+          "title": "PPA(V): Performance-Per-Watt Optimization with Variable Operating Voltage",
+          "type": "White Paper",
+          "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/white-papers/voltage-optimization-wp.pdf"
+        },
+        {
+          "title": "Getting Better Results Faster with the Singular RTL-to-GDSII Product",
+          "type": "Blog",
+          "url": "https://www.synopsys.com/blogs/chip-design/improving-results-quickly-with-singular-rtl-to-gdsii-product.html"
+        }
+      ],
+      "next_steps": [
+        {
+          "label": "Datasheet",
+          "url": "https://www.synopsys.com/content/dam/synopsys/implementation&signoff/datasheets/fusion-compiler-ds.pdf"
+        },
+        {
+          "label": "Explore Videos",
+          "url": "https://www.synopsys.com/implementation-and-signoff/physical-implementation/fusion-compiler/videos.html"
+        },
+        {
+          "label": "Get Started",
+          "url": "https://www.synopsys.com/contact-sales.html"
+        }
+      ]
+    }
+  ]
+}
